@@ -1,0 +1,11 @@
+สร้าง keypair:
+python license_issuer.py --gen-keys
+
+ออก perpetual แบบไม่ล็อกเครื่อง:
+python license_issuer.py --customer "ABC" --type perpetual --max-plcs 10
+
+ออก site/unlimited PLC:
+python license_issuer.py --customer "ABC SITE" --type site --max-plcs unlimited
+
+ออก license แบบล็อกเครื่อง (ใส่ machine_id ของลูกค้า):
+python license_issuer.py --customer "ABC" --type perpetual --device-id <MACHINE_ID> --max-plcs 5

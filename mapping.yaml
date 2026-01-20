@@ -1,0 +1,33 @@
+tags:
+- modbus:
+    address: 40001
+    datatype: FLOAT64
+    length: 4
+    swap: NONE
+    type: holding_register
+  slave_id: 1
+  tag: TEMP_01
+- modbus:
+    address: 40010
+    datatype: BOOL
+    length: 1
+    swap: NONE
+    type: holding_register
+  slave_id: 1
+  tag: MOTOR_RUN
+- modbus:
+    address: 40100
+    datatype: INT16
+    length: 1
+    swap: NONE
+    type: holding_register
+  slave_id: 1
+  tag: Test
+- modbus:
+    address: 41000
+    datatype: INT16
+    length: 1
+    swap: NONE
+    type: holding_register
+  slave_id: 1
+  tag: EE

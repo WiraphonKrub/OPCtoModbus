@@ -1,0 +1,3485 @@
+([('OPCModbusGateway',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/build/OPCModbusGateway/OPCModbusGateway',
+   'EXECUTABLE'),
+  ('python3.14/lib-dynload/_struct.cpython-314-darwin.so',
+   '/opt/homebrew/Cellar/python@3.14/3.14.2/Frameworks/Python.framework/Versions/3.14/lib/python3.14/lib-dynload/_struct.cpython-314-darwin.so',
+   'EXTENSION'),
+  ('python3.14/lib-dynload/zlib.cpython-314-darwin.so',
+   '/opt/homebrew/Cellar/python@3.14/3.14.2/Frameworks/Python.framework/Versions/3.14/lib/python3.14/lib-dynload/zlib.cpython-314-darwin.so',
+   'EXTENSION'),
+  ('Python.framework/Versions/3.14/Python',
+   '/opt/homebrew/Cellar/python@3.14/3.14.2/Frameworks/Python.framework/Versions/3.14/Python',
+   'BINARY'),
+  ('PySide6/Qt/plugins/tls/libqopensslbackend.dylib',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/plugins/tls/libqopensslbackend.dylib',
+   'BINARY'),
+  ('libssl.3.dylib', '/opt/homebrew/lib/libssl.3.dylib', 'BINARY'),
+  ('PySide6/Qt/plugins/tls/libqcertonlybackend.dylib',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/plugins/tls/libqcertonlybackend.dylib',
+   'BINARY'),
+  ('libcrypto.3.dylib', '/opt/homebrew/lib/libcrypto.3.dylib', 'BINARY'),
+  ('PySide6/Qt/plugins/networkinformation/libqapplenetworkinformation.dylib',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/plugins/networkinformation/libqapplenetworkinformation.dylib',
+   'BINARY'),
+  ('PySide6/Qt/plugins/tls/libqsecuretransportbackend.dylib',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/plugins/tls/libqsecuretransportbackend.dylib',
+   'BINARY'),
+  ('PySide6/Qt/plugins/styles/libqmacstyle.dylib',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/plugins/styles/libqmacstyle.dylib',
+   'BINARY'),
+  ('PySide6/Qt/plugins/imageformats/libqicns.dylib',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/plugins/imageformats/libqicns.dylib',
+   'BINARY'),
+  ('PySide6/Qt/plugins/imageformats/libqmacjp2.dylib',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/plugins/imageformats/libqmacjp2.dylib',
+   'BINARY'),
+  ('PySide6/Qt/plugins/imageformats/libqgif.dylib',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/plugins/imageformats/libqgif.dylib',
+   'BINARY'),
+  ('PySide6/Qt/plugins/platforms/libqoffscreen.dylib',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/plugins/platforms/libqoffscreen.dylib',
+   'BINARY'),
+  ('PySide6/Qt/plugins/iconengines/libqsvgicon.dylib',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/plugins/iconengines/libqsvgicon.dylib',
+   'BINARY'),
+  ('PySide6/Qt/plugins/platforms/libqminimal.dylib',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/plugins/platforms/libqminimal.dylib',
+   'BINARY'),
+  ('PySide6/Qt/plugins/platforms/libqcocoa.dylib',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/plugins/platforms/libqcocoa.dylib',
+   'BINARY'),
+  ('PySide6/Qt/plugins/imageformats/libqpdf.dylib',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/plugins/imageformats/libqpdf.dylib',
+   'BINARY'),
+  ('PySide6/Qt/plugins/imageformats/libqjpeg.dylib',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/plugins/imageformats/libqjpeg.dylib',
+   'BINARY'),
+  ('PySide6/Qt/plugins/platforminputcontexts/libqtvirtualkeyboardplugin.dylib',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/plugins/platforminputcontexts/libqtvirtualkeyboardplugin.dylib',
+   'BINARY'),
+  ('PySide6/Qt/plugins/imageformats/libqico.dylib',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/plugins/imageformats/libqico.dylib',
+   'BINARY'),
+  ('PySide6/Qt/plugins/imageformats/libqwebp.dylib',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/plugins/imageformats/libqwebp.dylib',
+   'BINARY'),
+  ('PySide6/Qt/plugins/imageformats/libqsvg.dylib',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/plugins/imageformats/libqsvg.dylib',
+   'BINARY'),
+  ('PySide6/Qt/plugins/imageformats/libqtga.dylib',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/plugins/imageformats/libqtga.dylib',
+   'BINARY'),
+  ('PySide6/Qt/plugins/imageformats/libqtiff.dylib',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/plugins/imageformats/libqtiff.dylib',
+   'BINARY'),
+  ('PySide6/Qt/plugins/imageformats/libqmacheif.dylib',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/plugins/imageformats/libqmacheif.dylib',
+   'BINARY'),
+  ('PySide6/Qt/plugins/imageformats/libqwbmp.dylib',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/plugins/imageformats/libqwbmp.dylib',
+   'BINARY'),
+  ('PySide6/Qt/plugins/generic/libqtuiotouchplugin.dylib',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/plugins/generic/libqtuiotouchplugin.dylib',
+   'BINARY'),
+  ('python3.14/lib-dynload/_csv.cpython-314-darwin.so',
+   '/opt/homebrew/Cellar/python@3.14/3.14.2/Frameworks/Python.framework/Versions/3.14/lib/python3.14/lib-dynload/_csv.cpython-314-darwin.so',
+   'EXTENSION'),
+  ('python3.14/lib-dynload/grp.cpython-314-darwin.so',
+   '/opt/homebrew/Cellar/python@3.14/3.14.2/Frameworks/Python.framework/Versions/3.14/lib/python3.14/lib-dynload/grp.cpython-314-darwin.so',
+   'EXTENSION'),
+  ('python3.14/lib-dynload/_zstd.cpython-314-darwin.so',
+   '/opt/homebrew/Cellar/python@3.14/3.14.2/Frameworks/Python.framework/Versions/3.14/lib/python3.14/lib-dynload/_zstd.cpython-314-darwin.so',
+   'EXTENSION'),
+  ('python3.14/lib-dynload/_lzma.cpython-314-darwin.so',
+   '/opt/homebrew/Cellar/python@3.14/3.14.2/Frameworks/Python.framework/Versions/3.14/lib/python3.14/lib-dynload/_lzma.cpython-314-darwin.so',
+   'EXTENSION'),
+  ('python3.14/lib-dynload/_bz2.cpython-314-darwin.so',
+   '/opt/homebrew/Cellar/python@3.14/3.14.2/Frameworks/Python.framework/Versions/3.14/lib/python3.14/lib-dynload/_bz2.cpython-314-darwin.so',
+   'EXTENSION'),
+  ('python3.14/lib-dynload/_statistics.cpython-314-darwin.so',
+   '/opt/homebrew/Cellar/python@3.14/3.14.2/Frameworks/Python.framework/Versions/3.14/lib/python3.14/lib-dynload/_statistics.cpython-314-darwin.so',
+   'EXTENSION'),
+  ('python3.14/lib-dynload/_decimal.cpython-314-darwin.so',
+   '/opt/homebrew/Cellar/python@3.14/3.14.2/Frameworks/Python.framework/Versions/3.14/lib/python3.14/lib-dynload/_decimal.cpython-314-darwin.so',
+   'EXTENSION'),
+  ('python3.14/lib-dynload/_pickle.cpython-314-darwin.so',
+   '/opt/homebrew/Cellar/python@3.14/3.14.2/Frameworks/Python.framework/Versions/3.14/lib/python3.14/lib-dynload/_pickle.cpython-314-darwin.so',
+   'EXTENSION'),
+  ('python3.14/lib-dynload/_hashlib.cpython-314-darwin.so',
+   '/opt/homebrew/Cellar/python@3.14/3.14.2/Frameworks/Python.framework/Versions/3.14/lib/python3.14/lib-dynload/_hashlib.cpython-314-darwin.so',
+   'EXTENSION'),
+  ('python3.14/lib-dynload/_sha3.cpython-314-darwin.so',
+   '/opt/homebrew/Cellar/python@3.14/3.14.2/Frameworks/Python.framework/Versions/3.14/lib/python3.14/lib-dynload/_sha3.cpython-314-darwin.so',
+   'EXTENSION'),
+  ('python3.14/lib-dynload/_blake2.cpython-314-darwin.so',
+   '/opt/homebrew/Cellar/python@3.14/3.14.2/Frameworks/Python.framework/Versions/3.14/lib/python3.14/lib-dynload/_blake2.cpython-314-darwin.so',
+   'EXTENSION'),
+  ('python3.14/lib-dynload/_md5.cpython-314-darwin.so',
+   '/opt/homebrew/Cellar/python@3.14/3.14.2/Frameworks/Python.framework/Versions/3.14/lib/python3.14/lib-dynload/_md5.cpython-314-darwin.so',
+   'EXTENSION'),
+  ('python3.14/lib-dynload/_sha1.cpython-314-darwin.so',
+   '/opt/homebrew/Cellar/python@3.14/3.14.2/Frameworks/Python.framework/Versions/3.14/lib/python3.14/lib-dynload/_sha1.cpython-314-darwin.so',
+   'EXTENSION'),
+  ('python3.14/lib-dynload/_sha2.cpython-314-darwin.so',
+   '/opt/homebrew/Cellar/python@3.14/3.14.2/Frameworks/Python.framework/Versions/3.14/lib/python3.14/lib-dynload/_sha2.cpython-314-darwin.so',
+   'EXTENSION'),
+  ('python3.14/lib-dynload/_random.cpython-314-darwin.so',
+   '/opt/homebrew/Cellar/python@3.14/3.14.2/Frameworks/Python.framework/Versions/3.14/lib/python3.14/lib-dynload/_random.cpython-314-darwin.so',
+   'EXTENSION'),
+  ('python3.14/lib-dynload/_bisect.cpython-314-darwin.so',
+   '/opt/homebrew/Cellar/python@3.14/3.14.2/Frameworks/Python.framework/Versions/3.14/lib/python3.14/lib-dynload/_bisect.cpython-314-darwin.so',
+   'EXTENSION'),
+  ('python3.14/lib-dynload/math.cpython-314-darwin.so',
+   '/opt/homebrew/Cellar/python@3.14/3.14.2/Frameworks/Python.framework/Versions/3.14/lib/python3.14/lib-dynload/math.cpython-314-darwin.so',
+   'EXTENSION'),
+  ('python3.14/lib-dynload/array.cpython-314-darwin.so',
+   '/opt/homebrew/Cellar/python@3.14/3.14.2/Frameworks/Python.framework/Versions/3.14/lib/python3.14/lib-dynload/array.cpython-314-darwin.so',
+   'EXTENSION'),
+  ('python3.14/lib-dynload/select.cpython-314-darwin.so',
+   '/opt/homebrew/Cellar/python@3.14/3.14.2/Frameworks/Python.framework/Versions/3.14/lib/python3.14/lib-dynload/select.cpython-314-darwin.so',
+   'EXTENSION'),
+  ('python3.14/lib-dynload/_socket.cpython-314-darwin.so',
+   '/opt/homebrew/Cellar/python@3.14/3.14.2/Frameworks/Python.framework/Versions/3.14/lib/python3.14/lib-dynload/_socket.cpython-314-darwin.so',
+   'EXTENSION'),
+  ('python3.14/lib-dynload/unicodedata.cpython-314-darwin.so',
+   '/opt/homebrew/Cellar/python@3.14/3.14.2/Frameworks/Python.framework/Versions/3.14/lib/python3.14/lib-dynload/unicodedata.cpython-314-darwin.so',
+   'EXTENSION'),
+  ('python3.14/lib-dynload/binascii.cpython-314-darwin.so',
+   '/opt/homebrew/Cellar/python@3.14/3.14.2/Frameworks/Python.framework/Versions/3.14/lib/python3.14/lib-dynload/binascii.cpython-314-darwin.so',
+   'EXTENSION'),
+  ('python3.14/lib-dynload/_scproxy.cpython-314-darwin.so',
+   '/opt/homebrew/Cellar/python@3.14/3.14.2/Frameworks/Python.framework/Versions/3.14/lib/python3.14/lib-dynload/_scproxy.cpython-314-darwin.so',
+   'EXTENSION'),
+  ('python3.14/lib-dynload/_ssl.cpython-314-darwin.so',
+   '/opt/homebrew/Cellar/python@3.14/3.14.2/Frameworks/Python.framework/Versions/3.14/lib/python3.14/lib-dynload/_ssl.cpython-314-darwin.so',
+   'EXTENSION'),
+  ('python3.14/lib-dynload/fcntl.cpython-314-darwin.so',
+   '/opt/homebrew/Cellar/python@3.14/3.14.2/Frameworks/Python.framework/Versions/3.14/lib/python3.14/lib-dynload/fcntl.cpython-314-darwin.so',
+   'EXTENSION'),
+  ('python3.14/lib-dynload/_json.cpython-314-darwin.so',
+   '/opt/homebrew/Cellar/python@3.14/3.14.2/Frameworks/Python.framework/Versions/3.14/lib/python3.14/lib-dynload/_json.cpython-314-darwin.so',
+   'EXTENSION'),
+  ('python3.14/lib-dynload/resource.cpython-314-darwin.so',
+   '/opt/homebrew/Cellar/python@3.14/3.14.2/Frameworks/Python.framework/Versions/3.14/lib/python3.14/lib-dynload/resource.cpython-314-darwin.so',
+   'EXTENSION'),
+  ('python3.14/lib-dynload/syslog.cpython-314-darwin.so',
+   '/opt/homebrew/Cellar/python@3.14/3.14.2/Frameworks/Python.framework/Versions/3.14/lib/python3.14/lib-dynload/syslog.cpython-314-darwin.so',
+   'EXTENSION'),
+  ('python3.14/lib-dynload/_posixsubprocess.cpython-314-darwin.so',
+   '/opt/homebrew/Cellar/python@3.14/3.14.2/Frameworks/Python.framework/Versions/3.14/lib/python3.14/lib-dynload/_posixsubprocess.cpython-314-darwin.so',
+   'EXTENSION'),
+  ('python3.14/lib-dynload/_asyncio.cpython-314-darwin.so',
+   '/opt/homebrew/Cellar/python@3.14/3.14.2/Frameworks/Python.framework/Versions/3.14/lib/python3.14/lib-dynload/_asyncio.cpython-314-darwin.so',
+   'EXTENSION'),
+  ('python3.14/lib-dynload/_interpqueues.cpython-314-darwin.so',
+   '/opt/homebrew/Cellar/python@3.14/3.14.2/Frameworks/Python.framework/Versions/3.14/lib/python3.14/lib-dynload/_interpqueues.cpython-314-darwin.so',
+   'EXTENSION'),
+  ('python3.14/lib-dynload/_queue.cpython-314-darwin.so',
+   '/opt/homebrew/Cellar/python@3.14/3.14.2/Frameworks/Python.framework/Versions/3.14/lib/python3.14/lib-dynload/_queue.cpython-314-darwin.so',
+   'EXTENSION'),
+  ('python3.14/lib-dynload/mmap.cpython-314-darwin.so',
+   '/opt/homebrew/Cellar/python@3.14/3.14.2/Frameworks/Python.framework/Versions/3.14/lib/python3.14/lib-dynload/mmap.cpython-314-darwin.so',
+   'EXTENSION'),
+  ('python3.14/lib-dynload/_posixshmem.cpython-314-darwin.so',
+   '/opt/homebrew/Cellar/python@3.14/3.14.2/Frameworks/Python.framework/Versions/3.14/lib/python3.14/lib-dynload/_posixshmem.cpython-314-darwin.so',
+   'EXTENSION'),
+  ('python3.14/lib-dynload/_ctypes.cpython-314-darwin.so',
+   '/opt/homebrew/Cellar/python@3.14/3.14.2/Frameworks/Python.framework/Versions/3.14/lib/python3.14/lib-dynload/_ctypes.cpython-314-darwin.so',
+   'EXTENSION'),
+  ('python3.14/lib-dynload/_hmac.cpython-314-darwin.so',
+   '/opt/homebrew/Cellar/python@3.14/3.14.2/Frameworks/Python.framework/Versions/3.14/lib/python3.14/lib-dynload/_hmac.cpython-314-darwin.so',
+   'EXTENSION'),
+  ('python3.14/lib-dynload/_multiprocessing.cpython-314-darwin.so',
+   '/opt/homebrew/Cellar/python@3.14/3.14.2/Frameworks/Python.framework/Versions/3.14/lib/python3.14/lib-dynload/_multiprocessing.cpython-314-darwin.so',
+   'EXTENSION'),
+  ('python3.14/lib-dynload/pyexpat.cpython-314-darwin.so',
+   '/opt/homebrew/Cellar/python@3.14/3.14.2/Frameworks/Python.framework/Versions/3.14/lib/python3.14/lib-dynload/pyexpat.cpython-314-darwin.so',
+   'EXTENSION'),
+  ('python3.14/lib-dynload/_interpreters.cpython-314-darwin.so',
+   '/opt/homebrew/Cellar/python@3.14/3.14.2/Frameworks/Python.framework/Versions/3.14/lib/python3.14/lib-dynload/_interpreters.cpython-314-darwin.so',
+   'EXTENSION'),
+  ('python3.14/lib-dynload/termios.cpython-314-darwin.so',
+   '/opt/homebrew/Cellar/python@3.14/3.14.2/Frameworks/Python.framework/Versions/3.14/lib/python3.14/lib-dynload/termios.cpython-314-darwin.so',
+   'EXTENSION'),
+  ('python3.14/lib-dynload/readline.cpython-314-darwin.so',
+   '/opt/homebrew/Cellar/python@3.14/3.14.2/Frameworks/Python.framework/Versions/3.14/lib/python3.14/lib-dynload/readline.cpython-314-darwin.so',
+   'EXTENSION'),
+  ('python3.14/lib-dynload/_multibytecodec.cpython-314-darwin.so',
+   '/opt/homebrew/Cellar/python@3.14/3.14.2/Frameworks/Python.framework/Versions/3.14/lib/python3.14/lib-dynload/_multibytecodec.cpython-314-darwin.so',
+   'EXTENSION'),
+  ('python3.14/lib-dynload/_codecs_jp.cpython-314-darwin.so',
+   '/opt/homebrew/Cellar/python@3.14/3.14.2/Frameworks/Python.framework/Versions/3.14/lib/python3.14/lib-dynload/_codecs_jp.cpython-314-darwin.so',
+   'EXTENSION'),
+  ('python3.14/lib-dynload/_codecs_kr.cpython-314-darwin.so',
+   '/opt/homebrew/Cellar/python@3.14/3.14.2/Frameworks/Python.framework/Versions/3.14/lib/python3.14/lib-dynload/_codecs_kr.cpython-314-darwin.so',
+   'EXTENSION'),
+  ('python3.14/lib-dynload/_codecs_iso2022.cpython-314-darwin.so',
+   '/opt/homebrew/Cellar/python@3.14/3.14.2/Frameworks/Python.framework/Versions/3.14/lib/python3.14/lib-dynload/_codecs_iso2022.cpython-314-darwin.so',
+   'EXTENSION'),
+  ('python3.14/lib-dynload/_codecs_cn.cpython-314-darwin.so',
+   '/opt/homebrew/Cellar/python@3.14/3.14.2/Frameworks/Python.framework/Versions/3.14/lib/python3.14/lib-dynload/_codecs_cn.cpython-314-darwin.so',
+   'EXTENSION'),
+  ('python3.14/lib-dynload/_codecs_tw.cpython-314-darwin.so',
+   '/opt/homebrew/Cellar/python@3.14/3.14.2/Frameworks/Python.framework/Versions/3.14/lib/python3.14/lib-dynload/_codecs_tw.cpython-314-darwin.so',
+   'EXTENSION'),
+  ('python3.14/lib-dynload/_codecs_hk.cpython-314-darwin.so',
+   '/opt/homebrew/Cellar/python@3.14/3.14.2/Frameworks/Python.framework/Versions/3.14/lib/python3.14/lib-dynload/_codecs_hk.cpython-314-darwin.so',
+   'EXTENSION'),
+  ('python3.14/lib-dynload/_heapq.cpython-314-darwin.so',
+   '/opt/homebrew/Cellar/python@3.14/3.14.2/Frameworks/Python.framework/Versions/3.14/lib/python3.14/lib-dynload/_heapq.cpython-314-darwin.so',
+   'EXTENSION'),
+  ('cryptography/hazmat/bindings/_rust.abi3.so',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/cryptography/hazmat/bindings/_rust.abi3.so',
+   'EXTENSION'),
+  ('_cffi_backend.cpython-314-darwin.so',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/_cffi_backend.cpython-314-darwin.so',
+   'EXTENSION'),
+  ('python3.14/lib-dynload/_dbm.cpython-314-darwin.so',
+   '/opt/homebrew/Cellar/python@3.14/3.14.2/Frameworks/Python.framework/Versions/3.14/lib/python3.14/lib-dynload/_dbm.cpython-314-darwin.so',
+   'EXTENSION'),
+  ('python3.14/lib-dynload/_uuid.cpython-314-darwin.so',
+   '/opt/homebrew/Cellar/python@3.14/3.14.2/Frameworks/Python.framework/Versions/3.14/lib/python3.14/lib-dynload/_uuid.cpython-314-darwin.so',
+   'EXTENSION'),
+  ('python3.14/lib-dynload/_elementtree.cpython-314-darwin.so',
+   '/opt/homebrew/Cellar/python@3.14/3.14.2/Frameworks/Python.framework/Versions/3.14/lib/python3.14/lib-dynload/_elementtree.cpython-314-darwin.so',
+   'EXTENSION'),
+  ('yaml/_yaml.cpython-314-darwin.so',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/yaml/_yaml.cpython-314-darwin.so',
+   'EXTENSION'),
+  ('PySide6/QtCore.abi3.so',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/QtCore.abi3.so',
+   'EXTENSION'),
+  ('shiboken6/Shiboken.abi3.so',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/shiboken6/Shiboken.abi3.so',
+   'EXTENSION'),
+  ('python3.14/lib-dynload/xxsubtype.cpython-314-darwin.so',
+   '/opt/homebrew/Cellar/python@3.14/3.14.2/Frameworks/Python.framework/Versions/3.14/lib/python3.14/lib-dynload/xxsubtype.cpython-314-darwin.so',
+   'EXTENSION'),
+  ('PySide6/QtNetwork.abi3.so',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/QtNetwork.abi3.so',
+   'EXTENSION'),
+  ('PySide6/QtWidgets.abi3.so',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/QtWidgets.abi3.so',
+   'EXTENSION'),
+  ('PySide6/QtGui.abi3.so',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/QtGui.abi3.so',
+   'EXTENSION'),
+  ('PySide6/QtDBus.abi3.so',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/QtDBus.abi3.so',
+   'EXTENSION'),
+  ('PySide6/Qt/lib/QtCore.framework/Versions/A/QtCore',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/lib/QtCore.framework/Versions/A/QtCore',
+   'BINARY'),
+  ('PySide6/Qt/lib/QtNetwork.framework/Versions/A/QtNetwork',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/lib/QtNetwork.framework/Versions/A/QtNetwork',
+   'BINARY'),
+  ('PySide6/Qt/lib/QtWidgets.framework/Versions/A/QtWidgets',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/lib/QtWidgets.framework/Versions/A/QtWidgets',
+   'BINARY'),
+  ('PySide6/Qt/lib/QtGui.framework/Versions/A/QtGui',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/lib/QtGui.framework/Versions/A/QtGui',
+   'BINARY'),
+  ('PySide6/Qt/lib/QtSvg.framework/Versions/A/QtSvg',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/lib/QtSvg.framework/Versions/A/QtSvg',
+   'BINARY'),
+  ('PySide6/Qt/lib/QtPdf.framework/Versions/A/QtPdf',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/lib/QtPdf.framework/Versions/A/QtPdf',
+   'BINARY'),
+  ('PySide6/Qt/lib/QtVirtualKeyboardQml.framework/Versions/A/QtVirtualKeyboardQml',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/lib/QtVirtualKeyboardQml.framework/Versions/A/QtVirtualKeyboardQml',
+   'BINARY'),
+  ('PySide6/Qt/lib/QtVirtualKeyboard.framework/Versions/A/QtVirtualKeyboard',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/lib/QtVirtualKeyboard.framework/Versions/A/QtVirtualKeyboard',
+   'BINARY'),
+  ('PySide6/Qt/lib/QtQuick.framework/Versions/A/QtQuick',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/lib/QtQuick.framework/Versions/A/QtQuick',
+   'BINARY'),
+  ('PySide6/Qt/lib/QtOpenGL.framework/Versions/A/QtOpenGL',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/lib/QtOpenGL.framework/Versions/A/QtOpenGL',
+   'BINARY'),
+  ('PySide6/Qt/lib/QtQml.framework/Versions/A/QtQml',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/lib/QtQml.framework/Versions/A/QtQml',
+   'BINARY'),
+  ('libzstd.1.dylib', '/opt/homebrew/opt/zstd/lib/libzstd.1.dylib', 'BINARY'),
+  ('liblzma.5.dylib', '/opt/homebrew/opt/xz/lib/liblzma.5.dylib', 'BINARY'),
+  ('libmpdec.4.dylib',
+   '/opt/homebrew/opt/mpdecimal/lib/libmpdec.4.dylib',
+   'BINARY'),
+  ('shiboken6/libshiboken6.abi3.6.10.dylib',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/shiboken6/libshiboken6.abi3.6.10.dylib',
+   'BINARY'),
+  ('PySide6/libpyside6.abi3.6.10.dylib',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/libpyside6.abi3.6.10.dylib',
+   'BINARY'),
+  ('PySide6/Qt/lib/QtDBus.framework/Versions/A/QtDBus',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/lib/QtDBus.framework/Versions/A/QtDBus',
+   'BINARY'),
+  ('PySide6/Qt/lib/QtQmlWorkerScript.framework/Versions/A/QtQmlWorkerScript',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/lib/QtQmlWorkerScript.framework/Versions/A/QtQmlWorkerScript',
+   'BINARY'),
+  ('PySide6/Qt/lib/QtQmlMeta.framework/Versions/A/QtQmlMeta',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/lib/QtQmlMeta.framework/Versions/A/QtQmlMeta',
+   'BINARY'),
+  ('PySide6/Qt/lib/QtQmlModels.framework/Versions/A/QtQmlModels',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/lib/QtQmlModels.framework/Versions/A/QtQmlModels',
+   'BINARY'),
+  ('config.yaml',
+   '/Volumes/DataStore/Project Dev/OPCtoModbus/opc_modbus_bundle/config.yaml',
+   'DATA'),
+  ('mapping.yaml',
+   '/Volumes/DataStore/Project Dev/OPCtoModbus/opc_modbus_bundle/mapping.yaml',
+   'DATA'),
+  ('dateutil/zoneinfo/dateutil-zoneinfo.tar.gz',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/dateutil/zoneinfo/dateutil-zoneinfo.tar.gz',
+   'DATA'),
+  ('cryptography-46.0.3.dist-info/licenses/LICENSE.APACHE',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/cryptography-46.0.3.dist-info/licenses/LICENSE.APACHE',
+   'DATA'),
+  ('cryptography-46.0.3.dist-info/WHEEL',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/cryptography-46.0.3.dist-info/WHEEL',
+   'DATA'),
+  ('cryptography-46.0.3.dist-info/licenses/LICENSE',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/cryptography-46.0.3.dist-info/licenses/LICENSE',
+   'DATA'),
+  ('cryptography-46.0.3.dist-info/INSTALLER',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/cryptography-46.0.3.dist-info/INSTALLER',
+   'DATA'),
+  ('cryptography-46.0.3.dist-info/licenses/LICENSE.BSD',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/cryptography-46.0.3.dist-info/licenses/LICENSE.BSD',
+   'DATA'),
+  ('cryptography-46.0.3.dist-info/METADATA',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/cryptography-46.0.3.dist-info/METADATA',
+   'DATA'),
+  ('cryptography-46.0.3.dist-info/RECORD',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/cryptography-46.0.3.dist-info/RECORD',
+   'DATA'),
+  ('pytz/zoneinfo/America/Kentucky/Monticello',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Kentucky/Monticello',
+   'DATA'),
+  ('pytz/zoneinfo/America/Kentucky/Louisville',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Kentucky/Louisville',
+   'DATA'),
+  ('pytz/zoneinfo/Singapore',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Singapore',
+   'DATA'),
+  ('pytz/zoneinfo/Atlantic/Faroe',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Atlantic/Faroe',
+   'DATA'),
+  ('pytz/zoneinfo/Etc/GMT-1',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Etc/GMT-1',
+   'DATA'),
+  ('pytz/zoneinfo/America/Argentina/Cordoba',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Argentina/Cordoba',
+   'DATA'),
+  ('pytz/zoneinfo/Europe/Kirov',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Europe/Kirov',
+   'DATA'),
+  ('pytz/zoneinfo/America/Grenada',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Grenada',
+   'DATA'),
+  ('pytz/zoneinfo/Etc/UTC',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Etc/UTC',
+   'DATA'),
+  ('pytz/zoneinfo/America/Dawson_Creek',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Dawson_Creek',
+   'DATA'),
+  ('pytz/zoneinfo/Africa/Lagos',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Africa/Lagos',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Magadan',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Magadan',
+   'DATA'),
+  ('pytz/zoneinfo/Australia/NSW',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Australia/NSW',
+   'DATA'),
+  ('pytz/zoneinfo/America/Rankin_Inlet',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Rankin_Inlet',
+   'DATA'),
+  ('pytz/zoneinfo/MST7MDT',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/MST7MDT',
+   'DATA'),
+  ('pytz/zoneinfo/Etc/GMT-0',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Etc/GMT-0',
+   'DATA'),
+  ('pytz/zoneinfo/Africa/Maseru',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Africa/Maseru',
+   'DATA'),
+  ('pytz/zoneinfo/America/New_York',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/New_York',
+   'DATA'),
+  ('pytz/zoneinfo/Africa/Bujumbura',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Africa/Bujumbura',
+   'DATA'),
+  ('pytz/zoneinfo/US/Mountain',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/US/Mountain',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Ho_Chi_Minh',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Ho_Chi_Minh',
+   'DATA'),
+  ('pytz/zoneinfo/America/Rio_Branco',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Rio_Branco',
+   'DATA'),
+  ('pytz/zoneinfo/Canada/Atlantic',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Canada/Atlantic',
+   'DATA'),
+  ('pytz/zoneinfo/Etc/GMT-9',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Etc/GMT-9',
+   'DATA'),
+  ('pytz/zoneinfo/US/Samoa',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/US/Samoa',
+   'DATA'),
+  ('pytz/zoneinfo/Atlantic/Stanley',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Atlantic/Stanley',
+   'DATA'),
+  ('pytz/zoneinfo/Indian/Christmas',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Indian/Christmas',
+   'DATA'),
+  ('pytz/zoneinfo/NZ',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/NZ',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Ashgabat',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Ashgabat',
+   'DATA'),
+  ('pytz/zoneinfo/Etc/Greenwich',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Etc/Greenwich',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Jakarta',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Jakarta',
+   'DATA'),
+  ('pytz/zoneinfo/Zulu',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Zulu',
+   'DATA'),
+  ('pytz/zoneinfo/Atlantic/St_Helena',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Atlantic/St_Helena',
+   'DATA'),
+  ('pytz/zoneinfo/Atlantic/Bermuda',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Atlantic/Bermuda',
+   'DATA'),
+  ('pytz/zoneinfo/America/Santo_Domingo',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Santo_Domingo',
+   'DATA'),
+  ('pytz/zoneinfo/America/St_Johns',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/St_Johns',
+   'DATA'),
+  ('pytz/zoneinfo/Europe/Stockholm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Europe/Stockholm',
+   'DATA'),
+  ('pytz/zoneinfo/Indian/Kerguelen',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Indian/Kerguelen',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Barnaul',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Barnaul',
+   'DATA'),
+  ('pytz/zoneinfo/America/Knox_IN',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Knox_IN',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Baku',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Baku',
+   'DATA'),
+  ('pytz/zoneinfo/Pacific/Pohnpei',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Pacific/Pohnpei',
+   'DATA'),
+  ('pytz/zoneinfo/America/El_Salvador',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/El_Salvador',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Chungking',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Chungking',
+   'DATA'),
+  ('pytz/zoneinfo/Antarctica/Vostok',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Antarctica/Vostok',
+   'DATA'),
+  ('pytz/zoneinfo/America/Argentina/Salta',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Argentina/Salta',
+   'DATA'),
+  ('pytz/zoneinfo/Pacific/Norfolk',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Pacific/Norfolk',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Almaty',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Almaty',
+   'DATA'),
+  ('pytz/zoneinfo/Europe/Nicosia',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Europe/Nicosia',
+   'DATA'),
+  ('pytz/zoneinfo/GMT0',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/GMT0',
+   'DATA'),
+  ('pytz/zoneinfo/America/Punta_Arenas',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Punta_Arenas',
+   'DATA'),
+  ('pytz/zoneinfo/Africa/Khartoum',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Africa/Khartoum',
+   'DATA'),
+  ('pytz/zoneinfo/UCT',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/UCT',
+   'DATA'),
+  ('pytz/zoneinfo/US/Aleutian',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/US/Aleutian',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Gaza',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Gaza',
+   'DATA'),
+  ('pytz/zoneinfo/Australia/South',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Australia/South',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Hebron',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Hebron',
+   'DATA'),
+  ('pytz/zoneinfo/America/Virgin',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Virgin',
+   'DATA'),
+  ('pytz/zoneinfo/Atlantic/Canary',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Atlantic/Canary',
+   'DATA'),
+  ('pytz/zoneinfo/Europe/Vatican',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Europe/Vatican',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Shanghai',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Shanghai',
+   'DATA'),
+  ('pytz/zoneinfo/America/St_Lucia',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/St_Lucia',
+   'DATA'),
+  ('pytz/zoneinfo/Pacific/Chuuk',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Pacific/Chuuk',
+   'DATA'),
+  ('pytz/zoneinfo/Europe/Kaliningrad',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Europe/Kaliningrad',
+   'DATA'),
+  ('pytz/zoneinfo/Atlantic/Faeroe',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Atlantic/Faeroe',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Bishkek',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Bishkek',
+   'DATA'),
+  ('pytz/zoneinfo/US/Michigan',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/US/Michigan',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Choibalsan',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Choibalsan',
+   'DATA'),
+  ('pytz/zoneinfo/America/Caracas',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Caracas',
+   'DATA'),
+  ('pytz/zoneinfo/Australia/Sydney',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Australia/Sydney',
+   'DATA'),
+  ('pytz/zoneinfo/Factory',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Factory',
+   'DATA'),
+  ('pytz/zoneinfo/Etc/GMT-11',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Etc/GMT-11',
+   'DATA'),
+  ('pytz/zoneinfo/zonenow.tab',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/zonenow.tab',
+   'DATA'),
+  ('pytz/zoneinfo/Pacific/Gambier',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Pacific/Gambier',
+   'DATA'),
+  ('pytz/zoneinfo/Etc/GMT-14',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Etc/GMT-14',
+   'DATA'),
+  ('pytz/zoneinfo/America/Tegucigalpa',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Tegucigalpa',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Qyzylorda',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Qyzylorda',
+   'DATA'),
+  ('pytz/zoneinfo/Etc/GMT+9',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Etc/GMT+9',
+   'DATA'),
+  ('pytz/zoneinfo/Atlantic/Reykjavik',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Atlantic/Reykjavik',
+   'DATA'),
+  ('pytz/zoneinfo/Etc/GMT-3',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Etc/GMT-3',
+   'DATA'),
+  ('pytz/zoneinfo/America/Indiana/Vincennes',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Indiana/Vincennes',
+   'DATA'),
+  ('pytz/zoneinfo/America/Indiana/Tell_City',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Indiana/Tell_City',
+   'DATA'),
+  ('pytz/zoneinfo/America/Indianapolis',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Indianapolis',
+   'DATA'),
+  ('pytz/zoneinfo/America/Detroit',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Detroit',
+   'DATA'),
+  ('pytz/zoneinfo/Antarctica/Macquarie',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Antarctica/Macquarie',
+   'DATA'),
+  ('pytz/zoneinfo/America/Havana',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Havana',
+   'DATA'),
+  ('pytz/zoneinfo/America/Puerto_Rico',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Puerto_Rico',
+   'DATA'),
+  ('pytz/zoneinfo/Pacific/Apia',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Pacific/Apia',
+   'DATA'),
+  ('pytz/zoneinfo/leapseconds',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/leapseconds',
+   'DATA'),
+  ('pytz/zoneinfo/Africa/Libreville',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Africa/Libreville',
+   'DATA'),
+  ('pytz/zoneinfo/Europe/Monaco',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Europe/Monaco',
+   'DATA'),
+  ('pytz/zoneinfo/Europe/Zurich',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Europe/Zurich',
+   'DATA'),
+  ('pytz/zoneinfo/Pacific/Kwajalein',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Pacific/Kwajalein',
+   'DATA'),
+  ('pytz/zoneinfo/Indian/Antananarivo',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Indian/Antananarivo',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Yakutsk',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Yakutsk',
+   'DATA'),
+  ('pytz/zoneinfo/America/Argentina/Jujuy',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Argentina/Jujuy',
+   'DATA'),
+  ('pytz/zoneinfo/America/Halifax',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Halifax',
+   'DATA'),
+  ('pytz/zoneinfo/America/Lower_Princes',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Lower_Princes',
+   'DATA'),
+  ('pytz/zoneinfo/America/Blanc-Sablon',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Blanc-Sablon',
+   'DATA'),
+  ('pytz/zoneinfo/Pacific/Funafuti',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Pacific/Funafuti',
+   'DATA'),
+  ('pytz/zoneinfo/Etc/GMT0',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Etc/GMT0',
+   'DATA'),
+  ('pytz/zoneinfo/America/Jamaica',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Jamaica',
+   'DATA'),
+  ('pytz/zoneinfo/America/Shiprock',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Shiprock',
+   'DATA'),
+  ('pytz/zoneinfo/Europe/Minsk',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Europe/Minsk',
+   'DATA'),
+  ('pytz/zoneinfo/EET',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/EET',
+   'DATA'),
+  ('pytz/zoneinfo/America/Danmarkshavn',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Danmarkshavn',
+   'DATA'),
+  ('pytz/zoneinfo/America/Argentina/Tucuman',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Argentina/Tucuman',
+   'DATA'),
+  ('pytz/zoneinfo/Etc/UCT',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Etc/UCT',
+   'DATA'),
+  ('pytz/zoneinfo/Pacific/Fiji',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Pacific/Fiji',
+   'DATA'),
+  ('pytz/zoneinfo/America/Edmonton',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Edmonton',
+   'DATA'),
+  ('pytz/zoneinfo/Etc/Zulu',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Etc/Zulu',
+   'DATA'),
+  ('pytz/zoneinfo/America/Managua',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Managua',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Kolkata',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Kolkata',
+   'DATA'),
+  ('pytz/zoneinfo/zone.tab',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/zone.tab',
+   'DATA'),
+  ('pytz/zoneinfo/America/Los_Angeles',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Los_Angeles',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Vientiane',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Vientiane',
+   'DATA'),
+  ('pytz/zoneinfo/Europe/Amsterdam',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Europe/Amsterdam',
+   'DATA'),
+  ('pytz/zoneinfo/Pacific/Palau',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Pacific/Palau',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Ust-Nera',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Ust-Nera',
+   'DATA'),
+  ('pytz/zoneinfo/Australia/ACT',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Australia/ACT',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Muscat',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Muscat',
+   'DATA'),
+  ('pytz/zoneinfo/Navajo',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Navajo',
+   'DATA'),
+  ('pytz/zoneinfo/America/Juneau',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Juneau',
+   'DATA'),
+  ('pytz/zoneinfo/Africa/Timbuktu',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Africa/Timbuktu',
+   'DATA'),
+  ('pytz/zoneinfo/Australia/North',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Australia/North',
+   'DATA'),
+  ('pytz/zoneinfo/Pacific/Guam',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Pacific/Guam',
+   'DATA'),
+  ('pytz/zoneinfo/Indian/Chagos',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Indian/Chagos',
+   'DATA'),
+  ('pytz/zoneinfo/Africa/Kigali',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Africa/Kigali',
+   'DATA'),
+  ('pytz/zoneinfo/Pacific/Guadalcanal',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Pacific/Guadalcanal',
+   'DATA'),
+  ('pytz/zoneinfo/US/Pacific',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/US/Pacific',
+   'DATA'),
+  ('pytz/zoneinfo/US/Hawaii',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/US/Hawaii',
+   'DATA'),
+  ('pytz/zoneinfo/America/St_Thomas',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/St_Thomas',
+   'DATA'),
+  ('pytz/zoneinfo/America/Vancouver',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Vancouver',
+   'DATA'),
+  ('pytz/zoneinfo/America/Chihuahua',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Chihuahua',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Aqtobe',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Aqtobe',
+   'DATA'),
+  ('pytz/zoneinfo/America/Boa_Vista',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Boa_Vista',
+   'DATA'),
+  ('pytz/zoneinfo/America/Regina',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Regina',
+   'DATA'),
+  ('pytz/zoneinfo/America/Toronto',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Toronto',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Urumqi',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Urumqi',
+   'DATA'),
+  ('pytz/zoneinfo/America/Sitka',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Sitka',
+   'DATA'),
+  ('pytz/zoneinfo/Europe/Athens',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Europe/Athens',
+   'DATA'),
+  ('pytz/zoneinfo/Pacific/Easter',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Pacific/Easter',
+   'DATA'),
+  ('pytz/zoneinfo/Indian/Mahe',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Indian/Mahe',
+   'DATA'),
+  ('pytz/zoneinfo/Arctic/Longyearbyen',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Arctic/Longyearbyen',
+   'DATA'),
+  ('pytz/zoneinfo/America/Metlakatla',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Metlakatla',
+   'DATA'),
+  ('pytz/zoneinfo/Jamaica',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Jamaica',
+   'DATA'),
+  ('pytz/zoneinfo/Europe/Simferopol',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Europe/Simferopol',
+   'DATA'),
+  ('pytz/zoneinfo/GMT-0',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/GMT-0',
+   'DATA'),
+  ('pytz/zoneinfo/America/Merida',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Merida',
+   'DATA'),
+  ('pytz/zoneinfo/Africa/Tripoli',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Africa/Tripoli',
+   'DATA'),
+  ('pytz/zoneinfo/America/Cancun',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Cancun',
+   'DATA'),
+  ('pytz/zoneinfo/America/Atka',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Atka',
+   'DATA'),
+  ('pytz/zoneinfo/Europe/Astrakhan',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Europe/Astrakhan',
+   'DATA'),
+  ('pytz/zoneinfo/America/Cambridge_Bay',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Cambridge_Bay',
+   'DATA'),
+  ('pytz/zoneinfo/America/Mendoza',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Mendoza',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Calcutta',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Calcutta',
+   'DATA'),
+  ('pytz/zoneinfo/Pacific/Johnston',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Pacific/Johnston',
+   'DATA'),
+  ('pytz/zoneinfo/Africa/Niamey',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Africa/Niamey',
+   'DATA'),
+  ('pytz/zoneinfo/America/Argentina/San_Luis',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Argentina/San_Luis',
+   'DATA'),
+  ('pytz/zoneinfo/America/Indiana/Knox',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Indiana/Knox',
+   'DATA'),
+  ('pytz/zoneinfo/America/Thunder_Bay',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Thunder_Bay',
+   'DATA'),
+  ('pytz/zoneinfo/Pacific/Kiritimati',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Pacific/Kiritimati',
+   'DATA'),
+  ('pytz/zoneinfo/America/Indiana/Petersburg',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Indiana/Petersburg',
+   'DATA'),
+  ('pytz/zoneinfo/Africa/Ouagadougou',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Africa/Ouagadougou',
+   'DATA'),
+  ('pytz/zoneinfo/Iran',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Iran',
+   'DATA'),
+  ('pytz/zoneinfo/America/Argentina/Rio_Gallegos',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Argentina/Rio_Gallegos',
+   'DATA'),
+  ('pytz/zoneinfo/Etc/GMT+3',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Etc/GMT+3',
+   'DATA'),
+  ('pytz/zoneinfo/Australia/Eucla',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Australia/Eucla',
+   'DATA'),
+  ('pytz/zoneinfo/Pacific/Niue',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Pacific/Niue',
+   'DATA'),
+  ('pytz/zoneinfo/WET',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/WET',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Kamchatka',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Kamchatka',
+   'DATA'),
+  ('pytz/zoneinfo/Africa/Asmera',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Africa/Asmera',
+   'DATA'),
+  ('pytz/zoneinfo/GMT',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/GMT',
+   'DATA'),
+  ('pytz/zoneinfo/Australia/Melbourne',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Australia/Melbourne',
+   'DATA'),
+  ('pytz/zoneinfo/America/Paramaribo',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Paramaribo',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Ashkhabad',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Ashkhabad',
+   'DATA'),
+  ('pytz/zoneinfo/America/Eirunepe',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Eirunepe',
+   'DATA'),
+  ('pytz/zoneinfo/Europe/London',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Europe/London',
+   'DATA'),
+  ('pytz/zoneinfo/HST',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/HST',
+   'DATA'),
+  ('pytz/zoneinfo/Europe/Helsinki',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Europe/Helsinki',
+   'DATA'),
+  ('pytz/zoneinfo/America/Santiago',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Santiago',
+   'DATA'),
+  ('pytz/zoneinfo/iso3166.tab',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/iso3166.tab',
+   'DATA'),
+  ('pytz/zoneinfo/Africa/Nouakchott',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Africa/Nouakchott',
+   'DATA'),
+  ('pytz/zoneinfo/Africa/Windhoek',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Africa/Windhoek',
+   'DATA'),
+  ('pytz/zoneinfo/Europe/Chisinau',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Europe/Chisinau',
+   'DATA'),
+  ('pytz/zoneinfo/America/Bahia_Banderas',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Bahia_Banderas',
+   'DATA'),
+  ('pytz/zoneinfo/Africa/Mogadishu',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Africa/Mogadishu',
+   'DATA'),
+  ('pytz/zoneinfo/Canada/Saskatchewan',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Canada/Saskatchewan',
+   'DATA'),
+  ('pytz/zoneinfo/America/Martinique',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Martinique',
+   'DATA'),
+  ('pytz/zoneinfo/Etc/GMT+5',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Etc/GMT+5',
+   'DATA'),
+  ('pytz/zoneinfo/Europe/Oslo',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Europe/Oslo',
+   'DATA'),
+  ('pytz/zoneinfo/Antarctica/Syowa',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Antarctica/Syowa',
+   'DATA'),
+  ('pytz/zoneinfo/Europe/Luxembourg',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Europe/Luxembourg',
+   'DATA'),
+  ('pytz/zoneinfo/Indian/Cocos',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Indian/Cocos',
+   'DATA'),
+  ('pytz/zoneinfo/Etc/GMT+1',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Etc/GMT+1',
+   'DATA'),
+  ('pytz/zoneinfo/US/Alaska',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/US/Alaska',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Thimphu',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Thimphu',
+   'DATA'),
+  ('pytz/zoneinfo/Pacific/Rarotonga',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Pacific/Rarotonga',
+   'DATA'),
+  ('pytz/zoneinfo/America/Cayenne',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Cayenne',
+   'DATA'),
+  ('pytz/zoneinfo/Etc/GMT',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Etc/GMT',
+   'DATA'),
+  ('pytz/zoneinfo/Brazil/East',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Brazil/East',
+   'DATA'),
+  ('pytz/zoneinfo/America/Argentina/Catamarca',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Argentina/Catamarca',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Katmandu',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Katmandu',
+   'DATA'),
+  ('pytz/zoneinfo/America/Argentina/ComodRivadavia',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Argentina/ComodRivadavia',
+   'DATA'),
+  ('pytz/zoneinfo/America/Argentina/Ushuaia',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Argentina/Ushuaia',
+   'DATA'),
+  ('pytz/zoneinfo/America/Goose_Bay',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Goose_Bay',
+   'DATA'),
+  ('pytz/zoneinfo/America/Lima',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Lima',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Tomsk',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Tomsk',
+   'DATA'),
+  ('pytz/zoneinfo/Europe/Lisbon',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Europe/Lisbon',
+   'DATA'),
+  ('pytz/zoneinfo/Indian/Maldives',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Indian/Maldives',
+   'DATA'),
+  ('pytz/zoneinfo/America/Tortola',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Tortola',
+   'DATA'),
+  ('pytz/zoneinfo/America/Boise',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Boise',
+   'DATA'),
+  ('pytz/zoneinfo/Brazil/West',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Brazil/West',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Tel_Aviv',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Tel_Aviv',
+   'DATA'),
+  ('pytz/zoneinfo/America/Indiana/Indianapolis',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Indiana/Indianapolis',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Chita',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Chita',
+   'DATA'),
+  ('pytz/zoneinfo/Africa/Djibouti',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Africa/Djibouti',
+   'DATA'),
+  ('pytz/zoneinfo/America/Swift_Current',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Swift_Current',
+   'DATA'),
+  ('pytz/zoneinfo/America/Porto_Acre',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Porto_Acre',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Chongqing',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Chongqing',
+   'DATA'),
+  ('pytz/zoneinfo/Europe/Malta',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Europe/Malta',
+   'DATA'),
+  ('pytz/zoneinfo/Europe/Kiev',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Europe/Kiev',
+   'DATA'),
+  ('pytz/zoneinfo/Africa/Nairobi',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Africa/Nairobi',
+   'DATA'),
+  ('pytz/zoneinfo/Europe/Zaporozhye',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Europe/Zaporozhye',
+   'DATA'),
+  ('pytz/zoneinfo/America/Pangnirtung',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Pangnirtung',
+   'DATA'),
+  ('pytz/zoneinfo/Europe/Vaduz',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Europe/Vaduz',
+   'DATA'),
+  ('pytz/zoneinfo/Indian/Mauritius',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Indian/Mauritius',
+   'DATA'),
+  ('pytz/zoneinfo/America/Godthab',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Godthab',
+   'DATA'),
+  ('pytz/zoneinfo/Antarctica/Troll',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Antarctica/Troll',
+   'DATA'),
+  ('pytz/zoneinfo/America/Atikokan',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Atikokan',
+   'DATA'),
+  ('pytz/zoneinfo/Africa/Bangui',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Africa/Bangui',
+   'DATA'),
+  ('pytz/zoneinfo/GMT+0',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/GMT+0',
+   'DATA'),
+  ('pytz/zoneinfo/America/Fort_Wayne',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Fort_Wayne',
+   'DATA'),
+  ('pytz/zoneinfo/America/Maceio',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Maceio',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Pyongyang',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Pyongyang',
+   'DATA'),
+  ('pytz/zoneinfo/Atlantic/Cape_Verde',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Atlantic/Cape_Verde',
+   'DATA'),
+  ('pytz/zoneinfo/Pacific/Chatham',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Pacific/Chatham',
+   'DATA'),
+  ('pytz/zoneinfo/Africa/Douala',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Africa/Douala',
+   'DATA'),
+  ('pytz/zoneinfo/Africa/Freetown',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Africa/Freetown',
+   'DATA'),
+  ('pytz/zoneinfo/Pacific/Majuro',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Pacific/Majuro',
+   'DATA'),
+  ('pytz/zoneinfo/Etc/GMT+0',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Etc/GMT+0',
+   'DATA'),
+  ('pytz/zoneinfo/America/Porto_Velho',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Porto_Velho',
+   'DATA'),
+  ('pytz/zoneinfo/Europe/Istanbul',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Europe/Istanbul',
+   'DATA'),
+  ('pytz/zoneinfo/Atlantic/Azores',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Atlantic/Azores',
+   'DATA'),
+  ('pytz/zoneinfo/Etc/GMT+7',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Etc/GMT+7',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Irkutsk',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Irkutsk',
+   'DATA'),
+  ('pytz/zoneinfo/Europe/Isle_of_Man',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Europe/Isle_of_Man',
+   'DATA'),
+  ('pytz/zoneinfo/tzdata.zi',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/tzdata.zi',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Novosibirsk',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Novosibirsk',
+   'DATA'),
+  ('pytz/zoneinfo/Australia/Lindeman',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Australia/Lindeman',
+   'DATA'),
+  ('pytz/zoneinfo/Israel',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Israel',
+   'DATA'),
+  ('pytz/zoneinfo/America/Catamarca',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Catamarca',
+   'DATA'),
+  ('pytz/zoneinfo/Etc/GMT-7',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Etc/GMT-7',
+   'DATA'),
+  ('pytz/zoneinfo/Africa/Addis_Ababa',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Africa/Addis_Ababa',
+   'DATA'),
+  ('pytz/zoneinfo/America/Thule',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Thule',
+   'DATA'),
+  ('pytz/zoneinfo/America/Kralendijk',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Kralendijk',
+   'DATA'),
+  ('pytz/zoneinfo/Mexico/BajaNorte',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Mexico/BajaNorte',
+   'DATA'),
+  ('pytz/zoneinfo/America/Asuncion',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Asuncion',
+   'DATA'),
+  ('pytz/zoneinfo/Europe/Ljubljana',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Europe/Ljubljana',
+   'DATA'),
+  ('pytz/zoneinfo/Europe/Dublin',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Europe/Dublin',
+   'DATA'),
+  ('pytz/zoneinfo/Europe/Bratislava',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Europe/Bratislava',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Krasnoyarsk',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Krasnoyarsk',
+   'DATA'),
+  ('pytz/zoneinfo/Pacific/Samoa',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Pacific/Samoa',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Amman',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Amman',
+   'DATA'),
+  ('pytz/zoneinfo/Europe/Berlin',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Europe/Berlin',
+   'DATA'),
+  ('pytz/zoneinfo/America/Guadeloupe',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Guadeloupe',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Macau',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Macau',
+   'DATA'),
+  ('pytz/zoneinfo/Europe/Vienna',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Europe/Vienna',
+   'DATA'),
+  ('pytz/zoneinfo/PST8PDT',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/PST8PDT',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Yangon',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Yangon',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Jayapura',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Jayapura',
+   'DATA'),
+  ('pytz/zoneinfo/Japan',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Japan',
+   'DATA'),
+  ('pytz/zoneinfo/Africa/Luanda',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Africa/Luanda',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Saigon',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Saigon',
+   'DATA'),
+  ('pytz/zoneinfo/GB',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/GB',
+   'DATA'),
+  ('pytz/zoneinfo/Europe/Mariehamn',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Europe/Mariehamn',
+   'DATA'),
+  ('pytz/zoneinfo/America/Ensenada',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Ensenada',
+   'DATA'),
+  ('pytz/zoneinfo/America/Ojinaga',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Ojinaga',
+   'DATA'),
+  ('pytz/zoneinfo/America/Santarem',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Santarem',
+   'DATA'),
+  ('pytz/zoneinfo/Pacific/Yap',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Pacific/Yap',
+   'DATA'),
+  ('pytz/zoneinfo/Europe/Belgrade',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Europe/Belgrade',
+   'DATA'),
+  ('pytz/zoneinfo/Africa/Accra',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Africa/Accra',
+   'DATA'),
+  ('pytz/zoneinfo/Europe/San_Marino',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Europe/San_Marino',
+   'DATA'),
+  ('pytz/zoneinfo/Europe/Vilnius',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Europe/Vilnius',
+   'DATA'),
+  ('pytz/zoneinfo/Africa/Cairo',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Africa/Cairo',
+   'DATA'),
+  ('pytz/zoneinfo/Europe/Tallinn',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Europe/Tallinn',
+   'DATA'),
+  ('pytz/zoneinfo/Egypt',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Egypt',
+   'DATA'),
+  ('pytz/zoneinfo/Brazil/DeNoronha',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Brazil/DeNoronha',
+   'DATA'),
+  ('pytz/zoneinfo/America/Anchorage',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Anchorage',
+   'DATA'),
+  ('pytz/zoneinfo/Europe/Prague',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Europe/Prague',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Hovd',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Hovd',
+   'DATA'),
+  ('pytz/zoneinfo/Etc/GMT-12',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Etc/GMT-12',
+   'DATA'),
+  ('pytz/zoneinfo/Pacific/Honolulu',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Pacific/Honolulu',
+   'DATA'),
+  ('pytz/zoneinfo/Pacific/Efate',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Pacific/Efate',
+   'DATA'),
+  ('pytz/zoneinfo/America/Matamoros',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Matamoros',
+   'DATA'),
+  ('pytz/zoneinfo/Greenwich',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Greenwich',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Atyrau',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Atyrau',
+   'DATA'),
+  ('pytz/zoneinfo/America/Cuiaba',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Cuiaba',
+   'DATA'),
+  ('pytz/zoneinfo/America/Indiana/Winamac',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Indiana/Winamac',
+   'DATA'),
+  ('pytz/zoneinfo/Pacific/Wake',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Pacific/Wake',
+   'DATA'),
+  ('pytz/zoneinfo/Pacific/Auckland',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Pacific/Auckland',
+   'DATA'),
+  ('pytz/zoneinfo/Antarctica/Palmer',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Antarctica/Palmer',
+   'DATA'),
+  ('pytz/zoneinfo/MST',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/MST',
+   'DATA'),
+  ('pytz/zoneinfo/America/Denver',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Denver',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Ujung_Pandang',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Ujung_Pandang',
+   'DATA'),
+  ('pytz/zoneinfo/Australia/Lord_Howe',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Australia/Lord_Howe',
+   'DATA'),
+  ('pytz/zoneinfo/Australia/LHI',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Australia/LHI',
+   'DATA'),
+  ('pytz/zoneinfo/Europe/Podgorica',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Europe/Podgorica',
+   'DATA'),
+  ('pytz/zoneinfo/America/Fort_Nelson',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Fort_Nelson',
+   'DATA'),
+  ('pytz/zoneinfo/America/Mazatlan',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Mazatlan',
+   'DATA'),
+  ('pytz/zoneinfo/Africa/Kinshasa',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Africa/Kinshasa',
+   'DATA'),
+  ('pytz/zoneinfo/Antarctica/DumontDUrville',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Antarctica/DumontDUrville',
+   'DATA'),
+  ('pytz/zoneinfo/Etc/GMT+11',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Etc/GMT+11',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Sakhalin',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Sakhalin',
+   'DATA'),
+  ('pytz/zoneinfo/UTC',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/UTC',
+   'DATA'),
+  ('pytz/zoneinfo/America/Argentina/San_Juan',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Argentina/San_Juan',
+   'DATA'),
+  ('pytz/zoneinfo/Europe/Ulyanovsk',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Europe/Ulyanovsk',
+   'DATA'),
+  ('pytz/zoneinfo/America/Yellowknife',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Yellowknife',
+   'DATA'),
+  ('pytz/zoneinfo/Europe/Samara',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Europe/Samara',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Tokyo',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Tokyo',
+   'DATA'),
+  ('pytz/zoneinfo/Australia/West',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Australia/West',
+   'DATA'),
+  ('pytz/zoneinfo/America/Port_of_Spain',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Port_of_Spain',
+   'DATA'),
+  ('pytz/zoneinfo/America/Santa_Isabel',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Santa_Isabel',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Qostanay',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Qostanay',
+   'DATA'),
+  ('pytz/zoneinfo/Africa/Algiers',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Africa/Algiers',
+   'DATA'),
+  ('pytz/zoneinfo/US/East-Indiana',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/US/East-Indiana',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Yekaterinburg',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Yekaterinburg',
+   'DATA'),
+  ('pytz/zoneinfo/Antarctica/Davis',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Antarctica/Davis',
+   'DATA'),
+  ('pytz/zoneinfo/Europe/Kyiv',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Europe/Kyiv',
+   'DATA'),
+  ('pytz/zoneinfo/Australia/Tasmania',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Australia/Tasmania',
+   'DATA'),
+  ('pytz/zoneinfo/Etc/GMT+4',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Etc/GMT+4',
+   'DATA'),
+  ('pytz/zoneinfo/America/Araguaina',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Araguaina',
+   'DATA'),
+  ('pytz/zoneinfo/America/Hermosillo',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Hermosillo',
+   'DATA'),
+  ('pytz/zoneinfo/Africa/Johannesburg',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Africa/Johannesburg',
+   'DATA'),
+  ('pytz/zoneinfo/US/Eastern',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/US/Eastern',
+   'DATA'),
+  ('pytz/zoneinfo/America/Cordoba',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Cordoba',
+   'DATA'),
+  ('pytz/zoneinfo/Pacific/Kanton',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Pacific/Kanton',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Anadyr',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Anadyr',
+   'DATA'),
+  ('pytz/zoneinfo/America/Noronha',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Noronha',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Aden',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Aden',
+   'DATA'),
+  ('pytz/zoneinfo/Pacific/Nauru',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Pacific/Nauru',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Karachi',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Karachi',
+   'DATA'),
+  ('pytz/zoneinfo/Mexico/General',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Mexico/General',
+   'DATA'),
+  ('pytz/zoneinfo/America/Manaus',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Manaus',
+   'DATA'),
+  ('pytz/zoneinfo/America/Adak',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Adak',
+   'DATA'),
+  ('pytz/zoneinfo/America/Marigot',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Marigot',
+   'DATA'),
+  ('pytz/zoneinfo/America/Iqaluit',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Iqaluit',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Dubai',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Dubai',
+   'DATA'),
+  ('pytz/zoneinfo/Australia/Victoria',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Australia/Victoria',
+   'DATA'),
+  ('pytz/zoneinfo/Europe/Madrid',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Europe/Madrid',
+   'DATA'),
+  ('pytz/zoneinfo/America/Nome',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Nome',
+   'DATA'),
+  ('pytz/zoneinfo/Turkey',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Turkey',
+   'DATA'),
+  ('pytz/zoneinfo/Pacific/Galapagos',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Pacific/Galapagos',
+   'DATA'),
+  ('pytz/zoneinfo/Australia/Darwin',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Australia/Darwin',
+   'DATA'),
+  ('pytz/zoneinfo/Africa/Ceuta',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Africa/Ceuta',
+   'DATA'),
+  ('pytz/zoneinfo/Etc/GMT+8',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Etc/GMT+8',
+   'DATA'),
+  ('pytz/zoneinfo/Africa/Dar_es_Salaam',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Africa/Dar_es_Salaam',
+   'DATA'),
+  ('pytz/zoneinfo/Africa/Blantyre',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Africa/Blantyre',
+   'DATA'),
+  ('pytz/zoneinfo/Africa/Mbabane',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Africa/Mbabane',
+   'DATA'),
+  ('pytz/zoneinfo/Portugal',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Portugal',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Pontianak',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Pontianak',
+   'DATA'),
+  ('pytz/zoneinfo/Africa/Bissau',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Africa/Bissau',
+   'DATA'),
+  ('pytz/zoneinfo/Brazil/Acre',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Brazil/Acre',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Colombo',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Colombo',
+   'DATA'),
+  ('pytz/zoneinfo/EST5EDT',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/EST5EDT',
+   'DATA'),
+  ('pytz/zoneinfo/Africa/Lusaka',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Africa/Lusaka',
+   'DATA'),
+  ('pytz/zoneinfo/America/Phoenix',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Phoenix',
+   'DATA'),
+  ('pytz/zoneinfo/Africa/Tunis',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Africa/Tunis',
+   'DATA'),
+  ('pytz/zoneinfo/Cuba',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Cuba',
+   'DATA'),
+  ('pytz/zoneinfo/America/St_Kitts',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/St_Kitts',
+   'DATA'),
+  ('pytz/zoneinfo/Australia/Currie',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Australia/Currie',
+   'DATA'),
+  ('pytz/zoneinfo/Africa/Monrovia',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Africa/Monrovia',
+   'DATA'),
+  ('pytz/zoneinfo/Atlantic/South_Georgia',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Atlantic/South_Georgia',
+   'DATA'),
+  ('pytz/zoneinfo/America/North_Dakota/Beulah',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/North_Dakota/Beulah',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Kuching',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Kuching',
+   'DATA'),
+  ('pytz/zoneinfo/Africa/Asmara',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Africa/Asmara',
+   'DATA'),
+  ('pytz/zoneinfo/America/Tijuana',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Tijuana',
+   'DATA'),
+  ('pytz/zoneinfo/Europe/Belfast',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Europe/Belfast',
+   'DATA'),
+  ('pytz/zoneinfo/Pacific/Truk',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Pacific/Truk',
+   'DATA'),
+  ('pytz/zoneinfo/Europe/Budapest',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Europe/Budapest',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Rangoon',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Rangoon',
+   'DATA'),
+  ('pytz/zoneinfo/Africa/Abidjan',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Africa/Abidjan',
+   'DATA'),
+  ('pytz/zoneinfo/America/Dominica',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Dominica',
+   'DATA'),
+  ('pytz/zoneinfo/Poland',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Poland',
+   'DATA'),
+  ('pytz/zoneinfo/Africa/Lome',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Africa/Lome',
+   'DATA'),
+  ('pytz/zoneinfo/America/Menominee',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Menominee',
+   'DATA'),
+  ('pytz/zoneinfo/America/Montserrat',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Montserrat',
+   'DATA'),
+  ('pytz/zoneinfo/Chile/EasterIsland',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Chile/EasterIsland',
+   'DATA'),
+  ('pytz/zoneinfo/Europe/Warsaw',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Europe/Warsaw',
+   'DATA'),
+  ('pytz/zoneinfo/Libya',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Libya',
+   'DATA'),
+  ('pytz/zoneinfo/Australia/Hobart',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Australia/Hobart',
+   'DATA'),
+  ('pytz/zoneinfo/ROK',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/ROK',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Nicosia',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Nicosia',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Tbilisi',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Tbilisi',
+   'DATA'),
+  ('pytz/zoneinfo/America/Bahia',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Bahia',
+   'DATA'),
+  ('pytz/zoneinfo/Europe/Copenhagen',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Europe/Copenhagen',
+   'DATA'),
+  ('pytz/zoneinfo/America/Miquelon',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Miquelon',
+   'DATA'),
+  ('pytz/zoneinfo/Europe/Moscow',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Europe/Moscow',
+   'DATA'),
+  ('pytz/zoneinfo/America/St_Barthelemy',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/St_Barthelemy',
+   'DATA'),
+  ('pytz/zoneinfo/Canada/Yukon',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Canada/Yukon',
+   'DATA'),
+  ('pytz/zoneinfo/America/La_Paz',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/La_Paz',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Qatar',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Qatar',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Bangkok',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Bangkok',
+   'DATA'),
+  ('pytz/zoneinfo/America/Port-au-Prince',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Port-au-Prince',
+   'DATA'),
+  ('pytz/zoneinfo/Chile/Continental',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Chile/Continental',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Hong_Kong',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Hong_Kong',
+   'DATA'),
+  ('pytz/zoneinfo/America/Indiana/Marengo',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Indiana/Marengo',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Harbin',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Harbin',
+   'DATA'),
+  ('pytz/zoneinfo/Europe/Bucharest',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Europe/Bucharest',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Kuala_Lumpur',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Kuala_Lumpur',
+   'DATA'),
+  ('pytz/zoneinfo/Europe/Zagreb',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Europe/Zagreb',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Taipei',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Taipei',
+   'DATA'),
+  ('pytz/zoneinfo/Africa/Juba',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Africa/Juba',
+   'DATA'),
+  ('pytz/zoneinfo/CST6CDT',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/CST6CDT',
+   'DATA'),
+  ('pytz/zoneinfo/Mexico/BajaSur',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Mexico/BajaSur',
+   'DATA'),
+  ('pytz/zoneinfo/Europe/Tiraspol',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Europe/Tiraspol',
+   'DATA'),
+  ('pytz/zoneinfo/America/Argentina/La_Rioja',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Argentina/La_Rioja',
+   'DATA'),
+  ('pytz/zoneinfo/Antarctica/Rothera',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Antarctica/Rothera',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Samarkand',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Samarkand',
+   'DATA'),
+  ('pytz/zoneinfo/Africa/El_Aaiun',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Africa/El_Aaiun',
+   'DATA'),
+  ('pytz/zoneinfo/America/Montreal',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Montreal',
+   'DATA'),
+  ('pytz/zoneinfo/Europe/Paris',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Europe/Paris',
+   'DATA'),
+  ('pytz/zoneinfo/America/Grand_Turk',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Grand_Turk',
+   'DATA'),
+  ('pytz/zoneinfo/Pacific/Midway',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Pacific/Midway',
+   'DATA'),
+  ('pytz/zoneinfo/Pacific/Marquesas',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Pacific/Marquesas',
+   'DATA'),
+  ('pytz/zoneinfo/Universal',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Universal',
+   'DATA'),
+  ('pytz/zoneinfo/Europe/Gibraltar',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Europe/Gibraltar',
+   'DATA'),
+  ('pytz/zoneinfo/Australia/Broken_Hill',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Australia/Broken_Hill',
+   'DATA'),
+  ('pytz/zoneinfo/Europe/Riga',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Europe/Riga',
+   'DATA'),
+  ('pytz/zoneinfo/America/Coral_Harbour',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Coral_Harbour',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Oral',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Oral',
+   'DATA'),
+  ('pytz/zoneinfo/Africa/Gaborone',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Africa/Gaborone',
+   'DATA'),
+  ('pytz/zoneinfo/America/Bogota',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Bogota',
+   'DATA'),
+  ('pytz/zoneinfo/Etc/GMT+6',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Etc/GMT+6',
+   'DATA'),
+  ('pytz/zoneinfo/America/Antigua',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Antigua',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Famagusta',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Famagusta',
+   'DATA'),
+  ('pytz/zoneinfo/US/Central',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/US/Central',
+   'DATA'),
+  ('pytz/zoneinfo/Pacific/Ponape',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Pacific/Ponape',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Baghdad',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Baghdad',
+   'DATA'),
+  ('pytz/zoneinfo/Europe/Sofia',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Europe/Sofia',
+   'DATA'),
+  ('pytz/zoneinfo/Africa/Sao_Tome',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Africa/Sao_Tome',
+   'DATA'),
+  ('pytz/zoneinfo/Africa/Kampala',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Africa/Kampala',
+   'DATA'),
+  ('pytz/zoneinfo/W-SU',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/W-SU',
+   'DATA'),
+  ('pytz/zoneinfo/Etc/GMT-5',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Etc/GMT-5',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Istanbul',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Istanbul',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Seoul',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Seoul',
+   'DATA'),
+  ('pytz/zoneinfo/Pacific/Port_Moresby',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Pacific/Port_Moresby',
+   'DATA'),
+  ('pytz/zoneinfo/Etc/GMT-2',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Etc/GMT-2',
+   'DATA'),
+  ('pytz/zoneinfo/America/Barbados',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Barbados',
+   'DATA'),
+  ('pytz/zoneinfo/Africa/Conakry',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Africa/Conakry',
+   'DATA'),
+  ('pytz/zoneinfo/America/Dawson',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Dawson',
+   'DATA'),
+  ('pytz/zoneinfo/Pacific/Wallis',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Pacific/Wallis',
+   'DATA'),
+  ('pytz/zoneinfo/Pacific/Enderbury',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Pacific/Enderbury',
+   'DATA'),
+  ('pytz/zoneinfo/America/Chicago',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Chicago',
+   'DATA'),
+  ('pytz/zoneinfo/America/Moncton',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Moncton',
+   'DATA'),
+  ('pytz/zoneinfo/America/Panama',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Panama',
+   'DATA'),
+  ('pytz/zoneinfo/Africa/Harare',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Africa/Harare',
+   'DATA'),
+  ('pytz/zoneinfo/Pacific/Tarawa',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Pacific/Tarawa',
+   'DATA'),
+  ('pytz/zoneinfo/America/Recife',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Recife',
+   'DATA'),
+  ('pytz/zoneinfo/America/Indiana/Vevay',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Indiana/Vevay',
+   'DATA'),
+  ('pytz/zoneinfo/MET',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/MET',
+   'DATA'),
+  ('pytz/zoneinfo/Etc/GMT+12',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Etc/GMT+12',
+   'DATA'),
+  ('pytz/zoneinfo/America/Winnipeg',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Winnipeg',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Dacca',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Dacca',
+   'DATA'),
+  ('pytz/zoneinfo/America/Coyhaique',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Coyhaique',
+   'DATA'),
+  ('pytz/zoneinfo/America/Scoresbysund',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Scoresbysund',
+   'DATA'),
+  ('pytz/zoneinfo/America/Creston',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Creston',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Dili',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Dili',
+   'DATA'),
+  ('pytz/zoneinfo/America/Argentina/Mendoza',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Argentina/Mendoza',
+   'DATA'),
+  ('pytz/zoneinfo/Etc/GMT-4',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Etc/GMT-4',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Tehran',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Tehran',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Omsk',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Omsk',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Thimbu',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Thimbu',
+   'DATA'),
+  ('pytz/zoneinfo/Europe/Jersey',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Europe/Jersey',
+   'DATA'),
+  ('pytz/zoneinfo/America/Aruba',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Aruba',
+   'DATA'),
+  ('pytz/zoneinfo/America/Yakutat',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Yakutat',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Damascus',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Damascus',
+   'DATA'),
+  ('pytz/zoneinfo/America/Curacao',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Curacao',
+   'DATA'),
+  ('pytz/zoneinfo/Europe/Brussels',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Europe/Brussels',
+   'DATA'),
+  ('pytz/zoneinfo/Etc/GMT+10',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Etc/GMT+10',
+   'DATA'),
+  ('pytz/zoneinfo/America/Nassau',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Nassau',
+   'DATA'),
+  ('pytz/zoneinfo/America/Jujuy',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Jujuy',
+   'DATA'),
+  ('pytz/zoneinfo/Pacific/Tongatapu',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Pacific/Tongatapu',
+   'DATA'),
+  ('pytz/zoneinfo/Pacific/Saipan',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Pacific/Saipan',
+   'DATA'),
+  ('pytz/zoneinfo/America/Guayaquil',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Guayaquil',
+   'DATA'),
+  ('pytz/zoneinfo/Canada/Eastern',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Canada/Eastern',
+   'DATA'),
+  ('pytz/zoneinfo/Pacific/Noumea',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Pacific/Noumea',
+   'DATA'),
+  ('pytz/zoneinfo/NZ-CHAT',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/NZ-CHAT',
+   'DATA'),
+  ('pytz/zoneinfo/Africa/Porto-Novo',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Africa/Porto-Novo',
+   'DATA'),
+  ('pytz/zoneinfo/Africa/Banjul',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Africa/Banjul',
+   'DATA'),
+  ('pytz/zoneinfo/Africa/Dakar',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Africa/Dakar',
+   'DATA'),
+  ('pytz/zoneinfo/Antarctica/Casey',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Antarctica/Casey',
+   'DATA'),
+  ('pytz/zoneinfo/GB-Eire',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/GB-Eire',
+   'DATA'),
+  ('pytz/zoneinfo/America/Monterrey',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Monterrey',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Brunei',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Brunei',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Ulaanbaatar',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Ulaanbaatar',
+   'DATA'),
+  ('pytz/zoneinfo/Europe/Andorra',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Europe/Andorra',
+   'DATA'),
+  ('pytz/zoneinfo/America/Ciudad_Juarez',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Ciudad_Juarez',
+   'DATA'),
+  ('pytz/zoneinfo/Etc/GMT+2',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Etc/GMT+2',
+   'DATA'),
+  ('pytz/zoneinfo/Africa/Lubumbashi',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Africa/Lubumbashi',
+   'DATA'),
+  ('pytz/zoneinfo/America/Resolute',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Resolute',
+   'DATA'),
+  ('pytz/zoneinfo/Atlantic/Madeira',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Atlantic/Madeira',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Bahrain',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Bahrain',
+   'DATA'),
+  ('pytz/zoneinfo/America/Anguilla',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Anguilla',
+   'DATA'),
+  ('pytz/zoneinfo/Indian/Reunion',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Indian/Reunion',
+   'DATA'),
+  ('pytz/zoneinfo/America/Louisville',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Louisville',
+   'DATA'),
+  ('pytz/zoneinfo/America/Guyana',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Guyana',
+   'DATA'),
+  ('pytz/zoneinfo/US/Indiana-Starke',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/US/Indiana-Starke',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Ulan_Bator',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Ulan_Bator',
+   'DATA'),
+  ('pytz/zoneinfo/America/Sao_Paulo',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Sao_Paulo',
+   'DATA'),
+  ('pytz/zoneinfo/Pacific/Bougainville',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Pacific/Bougainville',
+   'DATA'),
+  ('pytz/zoneinfo/America/Montevideo',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Montevideo',
+   'DATA'),
+  ('pytz/zoneinfo/Indian/Mayotte',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Indian/Mayotte',
+   'DATA'),
+  ('pytz/zoneinfo/America/Cayman',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Cayman',
+   'DATA'),
+  ('pytz/zoneinfo/PRC',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/PRC',
+   'DATA'),
+  ('pytz/zoneinfo/US/Arizona',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/US/Arizona',
+   'DATA'),
+  ('pytz/zoneinfo/Africa/Bamako',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Africa/Bamako',
+   'DATA'),
+  ('pytz/zoneinfo/America/Nipigon',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Nipigon',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Jerusalem',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Jerusalem',
+   'DATA'),
+  ('pytz/zoneinfo/America/Inuvik',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Inuvik',
+   'DATA'),
+  ('pytz/zoneinfo/Europe/Rome',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Europe/Rome',
+   'DATA'),
+  ('pytz/zoneinfo/Europe/Saratov',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Europe/Saratov',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Yerevan',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Yerevan',
+   'DATA'),
+  ('pytz/zoneinfo/Eire',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Eire',
+   'DATA'),
+  ('pytz/zoneinfo/Africa/Brazzaville',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Africa/Brazzaville',
+   'DATA'),
+  ('pytz/zoneinfo/ROC',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/ROC',
+   'DATA'),
+  ('pytz/zoneinfo/Atlantic/Jan_Mayen',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Atlantic/Jan_Mayen',
+   'DATA'),
+  ('pytz/zoneinfo/Etc/GMT-8',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Etc/GMT-8',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Vladivostok',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Vladivostok',
+   'DATA'),
+  ('pytz/zoneinfo/Canada/Newfoundland',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Canada/Newfoundland',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Novokuznetsk',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Novokuznetsk',
+   'DATA'),
+  ('pytz/zoneinfo/Europe/Skopje',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Europe/Skopje',
+   'DATA'),
+  ('pytz/zoneinfo/Europe/Volgograd',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Europe/Volgograd',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Kathmandu',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Kathmandu',
+   'DATA'),
+  ('pytz/zoneinfo/Africa/Maputo',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Africa/Maputo',
+   'DATA'),
+  ('pytz/zoneinfo/Canada/Pacific',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Canada/Pacific',
+   'DATA'),
+  ('pytz/zoneinfo/America/Belize',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Belize',
+   'DATA'),
+  ('pytz/zoneinfo/Etc/GMT-6',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Etc/GMT-6',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Dushanbe',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Dushanbe',
+   'DATA'),
+  ('pytz/zoneinfo/Australia/Perth',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Australia/Perth',
+   'DATA'),
+  ('pytz/zoneinfo/Australia/Canberra',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Australia/Canberra',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Khandyga',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Khandyga',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Macao',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Macao',
+   'DATA'),
+  ('pytz/zoneinfo/Etc/GMT-13',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Etc/GMT-13',
+   'DATA'),
+  ('pytz/zoneinfo/Europe/Guernsey',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Europe/Guernsey',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Dhaka',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Dhaka',
+   'DATA'),
+  ('pytz/zoneinfo/Pacific/Pitcairn',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Pacific/Pitcairn',
+   'DATA'),
+  ('pytz/zoneinfo/Africa/Malabo',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Africa/Malabo',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Phnom_Penh',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Phnom_Penh',
+   'DATA'),
+  ('pytz/zoneinfo/Australia/Adelaide',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Australia/Adelaide',
+   'DATA'),
+  ('pytz/zoneinfo/America/Nuuk',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Nuuk',
+   'DATA'),
+  ('pytz/zoneinfo/CET',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/CET',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Makassar',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Makassar',
+   'DATA'),
+  ('pytz/zoneinfo/Europe/Tirane',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Europe/Tirane',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Beirut',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Beirut',
+   'DATA'),
+  ('pytz/zoneinfo/Iceland',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Iceland',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Aqtau',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Aqtau',
+   'DATA'),
+  ('pytz/zoneinfo/America/Whitehorse',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Whitehorse',
+   'DATA'),
+  ('pytz/zoneinfo/America/Belem',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Belem',
+   'DATA'),
+  ('pytz/zoneinfo/Antarctica/South_Pole',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Antarctica/South_Pole',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Kabul',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Kabul',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Kuwait',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Kuwait',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Singapore',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Singapore',
+   'DATA'),
+  ('pytz/zoneinfo/America/Rainy_River',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Rainy_River',
+   'DATA'),
+  ('pytz/zoneinfo/America/Buenos_Aires',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Buenos_Aires',
+   'DATA'),
+  ('pytz/zoneinfo/Africa/Ndjamena',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Africa/Ndjamena',
+   'DATA'),
+  ('pytz/zoneinfo/America/Campo_Grande',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Campo_Grande',
+   'DATA'),
+  ('pytz/zoneinfo/Pacific/Fakaofo',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Pacific/Fakaofo',
+   'DATA'),
+  ('pytz/zoneinfo/America/Rosario',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Rosario',
+   'DATA'),
+  ('pytz/zoneinfo/Australia/Brisbane',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Australia/Brisbane',
+   'DATA'),
+  ('pytz/zoneinfo/Antarctica/McMurdo',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Antarctica/McMurdo',
+   'DATA'),
+  ('pytz/zoneinfo/America/Costa_Rica',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Costa_Rica',
+   'DATA'),
+  ('pytz/zoneinfo/Europe/Uzhgorod',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Europe/Uzhgorod',
+   'DATA'),
+  ('pytz/zoneinfo/Pacific/Kosrae',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Pacific/Kosrae',
+   'DATA'),
+  ('pytz/zoneinfo/Australia/Queensland',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Australia/Queensland',
+   'DATA'),
+  ('pytz/zoneinfo/Hongkong',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Hongkong',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Manila',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Manila',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Riyadh',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Riyadh',
+   'DATA'),
+  ('pytz/zoneinfo/America/Glace_Bay',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Glace_Bay',
+   'DATA'),
+  ('pytz/zoneinfo/Canada/Mountain',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Canada/Mountain',
+   'DATA'),
+  ('pytz/zoneinfo/Australia/Yancowinna',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Australia/Yancowinna',
+   'DATA'),
+  ('pytz/zoneinfo/America/Argentina/Buenos_Aires',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Argentina/Buenos_Aires',
+   'DATA'),
+  ('pytz/zoneinfo/Indian/Comoro',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Indian/Comoro',
+   'DATA'),
+  ('pytz/zoneinfo/Pacific/Pago_Pago',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Pacific/Pago_Pago',
+   'DATA'),
+  ('pytz/zoneinfo/Europe/Sarajevo',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Europe/Sarajevo',
+   'DATA'),
+  ('pytz/zoneinfo/Etc/Universal',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Etc/Universal',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Tashkent',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Tashkent',
+   'DATA'),
+  ('pytz/zoneinfo/America/St_Vincent',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/St_Vincent',
+   'DATA'),
+  ('pytz/zoneinfo/Canada/Central',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Canada/Central',
+   'DATA'),
+  ('pytz/zoneinfo/Europe/Busingen',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Europe/Busingen',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Srednekolymsk',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Srednekolymsk',
+   'DATA'),
+  ('pytz/zoneinfo/Etc/GMT-10',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Etc/GMT-10',
+   'DATA'),
+  ('pytz/zoneinfo/America/Guatemala',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Guatemala',
+   'DATA'),
+  ('pytz/zoneinfo/EST',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/EST',
+   'DATA'),
+  ('pytz/zoneinfo/zone1970.tab',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/zone1970.tab',
+   'DATA'),
+  ('pytz/zoneinfo/Antarctica/Mawson',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Antarctica/Mawson',
+   'DATA'),
+  ('pytz/zoneinfo/Pacific/Tahiti',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Pacific/Tahiti',
+   'DATA'),
+  ('pytz/zoneinfo/America/North_Dakota/Center',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/North_Dakota/Center',
+   'DATA'),
+  ('pytz/zoneinfo/Kwajalein',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Kwajalein',
+   'DATA'),
+  ('pytz/zoneinfo/America/Mexico_City',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Mexico_City',
+   'DATA'),
+  ('pytz/zoneinfo/Africa/Casablanca',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Africa/Casablanca',
+   'DATA'),
+  ('pytz/zoneinfo/America/Fortaleza',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/Fortaleza',
+   'DATA'),
+  ('pytz/zoneinfo/America/North_Dakota/New_Salem',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/America/North_Dakota/New_Salem',
+   'DATA'),
+  ('pytz/zoneinfo/Asia/Kashgar',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/pytz/zoneinfo/Asia/Kashgar',
+   'DATA'),
+  ('setuptools/_vendor/importlib_metadata-8.0.0.dist-info/WHEEL',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/setuptools/_vendor/importlib_metadata-8.0.0.dist-info/WHEEL',
+   'DATA'),
+  ('setuptools/_vendor/importlib_metadata-8.0.0.dist-info/LICENSE',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/setuptools/_vendor/importlib_metadata-8.0.0.dist-info/LICENSE',
+   'DATA'),
+  ('setuptools/_vendor/importlib_metadata-8.0.0.dist-info/INSTALLER',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/setuptools/_vendor/importlib_metadata-8.0.0.dist-info/INSTALLER',
+   'DATA'),
+  ('setuptools/_vendor/importlib_metadata-8.0.0.dist-info/REQUESTED',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/setuptools/_vendor/importlib_metadata-8.0.0.dist-info/REQUESTED',
+   'DATA'),
+  ('setuptools/_vendor/importlib_metadata-8.0.0.dist-info/top_level.txt',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/setuptools/_vendor/importlib_metadata-8.0.0.dist-info/top_level.txt',
+   'DATA'),
+  ('setuptools/_vendor/importlib_metadata-8.0.0.dist-info/METADATA',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/setuptools/_vendor/importlib_metadata-8.0.0.dist-info/METADATA',
+   'DATA'),
+  ('setuptools/_vendor/importlib_metadata-8.0.0.dist-info/RECORD',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/setuptools/_vendor/importlib_metadata-8.0.0.dist-info/RECORD',
+   'DATA'),
+  ('setuptools/_vendor/jaraco/text/Lorem ipsum.txt',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/setuptools/_vendor/jaraco/text/Lorem '
+   'ipsum.txt',
+   'DATA'),
+  ('PySide6/Qt/translations/qt_help_it.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qt_help_it.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qtbase_pt_BR.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qtbase_pt_BR.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qtbase_ka.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qtbase_ka.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qt_help_gl.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qt_help_gl.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qt_help_ca.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qt_help_ca.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qt_ca.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qt_ca.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qtbase_cs.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qtbase_cs.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qtbase_fa.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qtbase_fa.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qtbase_ja.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qtbase_ja.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qt_help_da.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qt_help_da.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qtbase_zh_TW.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qtbase_zh_TW.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qt_bg.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qt_bg.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qtbase_bg.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qtbase_bg.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qtbase_ca.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qtbase_ca.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qt_nn.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qt_nn.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qtbase_sv.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qtbase_sv.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qtbase_ru.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qtbase_ru.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qt_sl.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qt_sl.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qt_help_ru.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qt_help_ru.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qtbase_fi.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qtbase_fi.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qtbase_de.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qtbase_de.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qtbase_zh_CN.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qtbase_zh_CN.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qt_nl.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qt_nl.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qt_en.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qt_en.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qt_help_ko.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qt_help_ko.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qt_help_pt_BR.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qt_help_pt_BR.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qt_pt_PT.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qt_pt_PT.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qt_zh_TW.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qt_zh_TW.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qt_lt.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qt_lt.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qtbase_uk.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qtbase_uk.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qtbase_nl.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qtbase_nl.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qtbase_pl.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qtbase_pl.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qt_cs.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qt_cs.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qt_da.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qt_da.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qt_help_hr.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qt_help_hr.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qt_lg.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qt_lg.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qt_help_es.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qt_help_es.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qt_help_sv.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qt_help_sv.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qtbase_hr.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qtbase_hr.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qt_de.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qt_de.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qt_help_sk.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qt_help_sk.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qt_help_nl.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qt_help_nl.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qt_it.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qt_it.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qtbase_nn.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qtbase_nn.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qt_help_zh_TW.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qt_help_zh_TW.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qtbase_ar.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qtbase_ar.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qt_zh_CN.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qt_zh_CN.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qt_help_ja.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qt_help_ja.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qt_help_uk.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qt_help_uk.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qtbase_tr.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qtbase_tr.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qt_ka.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qt_ka.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qtbase_it.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qtbase_it.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qtbase_es.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qtbase_es.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qt_sk.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qt_sk.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qt_help_pl.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qt_help_pl.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qt_help_de.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qt_help_de.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qt_help_en.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qt_help_en.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qt_help_ar.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qt_help_ar.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qt_help_fr.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qt_help_fr.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qt_pt_BR.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qt_pt_BR.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qtbase_he.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qtbase_he.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qt_fa.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qt_fa.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qt_ko.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qt_ko.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qtbase_gd.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qtbase_gd.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qtbase_en.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qtbase_en.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qt_help_sl.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qt_help_sl.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qtbase_fr.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qtbase_fr.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qt_es.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qt_es.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qt_help_zh_CN.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qt_help_zh_CN.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qt_ar.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qt_ar.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qtbase_lv.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qtbase_lv.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qt_help_bg.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qt_help_bg.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qt_hu.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qt_hu.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qt_help_hu.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qt_help_hu.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qtbase_ko.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qtbase_ko.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qt_ru.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qt_ru.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qt_sv.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qt_sv.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qt_uk.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qt_uk.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qtbase_hu.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qtbase_hu.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qt_help_cs.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qt_help_cs.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qt_ja.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qt_ja.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qt_gd.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qt_gd.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qt_hr.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qt_hr.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qt_gl.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qt_gl.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qt_fi.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qt_fi.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qt_fr.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qt_fr.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qtbase_lg.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qtbase_lg.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qt_pl.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qt_pl.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qt_he.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qt_he.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qt_help_ka.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qt_help_ka.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qt_help_tr.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qt_help_tr.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qt_tr.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qt_tr.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qt_lv.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qt_lv.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qt_help_nn.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qt_help_nn.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qtbase_da.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qtbase_da.qm',
+   'DATA'),
+  ('PySide6/Qt/translations/qtbase_sk.qm',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/translations/qtbase_sk.qm',
+   'DATA'),
+  ('Python', 'Python.framework/Versions/3.14/Python', 'SYMLINK'),
+  ('asyncua-1.1.8.dist-info/METADATA',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/asyncua-1.1.8.dist-info/METADATA',
+   'DATA'),
+  ('asyncua-1.1.8.dist-info/INSTALLER',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/asyncua-1.1.8.dist-info/INSTALLER',
+   'DATA'),
+  ('asyncua-1.1.8.dist-info/entry_points.txt',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/asyncua-1.1.8.dist-info/entry_points.txt',
+   'DATA'),
+  ('asyncua-1.1.8.dist-info/WHEEL',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/asyncua-1.1.8.dist-info/WHEEL',
+   'DATA'),
+  ('asyncua-1.1.8.dist-info/RECORD',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/asyncua-1.1.8.dist-info/RECORD',
+   'DATA'),
+  ('asyncua-1.1.8.dist-info/REQUESTED',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/asyncua-1.1.8.dist-info/REQUESTED',
+   'DATA'),
+  ('asyncua-1.1.8.dist-info/licenses/COPYING',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/asyncua-1.1.8.dist-info/licenses/COPYING',
+   'DATA'),
+  ('base_library.zip',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/build/OPCModbusGateway/base_library.zip',
+   'DATA'),
+  ('QtCore', 'PySide6/Qt/lib/QtCore.framework/Versions/A/QtCore', 'SYMLINK'),
+  ('QtNetwork',
+   'PySide6/Qt/lib/QtNetwork.framework/Versions/A/QtNetwork',
+   'SYMLINK'),
+  ('QtWidgets',
+   'PySide6/Qt/lib/QtWidgets.framework/Versions/A/QtWidgets',
+   'SYMLINK'),
+  ('QtGui', 'PySide6/Qt/lib/QtGui.framework/Versions/A/QtGui', 'SYMLINK'),
+  ('QtSvg', 'PySide6/Qt/lib/QtSvg.framework/Versions/A/QtSvg', 'SYMLINK'),
+  ('QtPdf', 'PySide6/Qt/lib/QtPdf.framework/Versions/A/QtPdf', 'SYMLINK'),
+  ('QtVirtualKeyboardQml',
+   'PySide6/Qt/lib/QtVirtualKeyboardQml.framework/Versions/A/QtVirtualKeyboardQml',
+   'SYMLINK'),
+  ('QtVirtualKeyboard',
+   'PySide6/Qt/lib/QtVirtualKeyboard.framework/Versions/A/QtVirtualKeyboard',
+   'SYMLINK'),
+  ('QtQuick', 'PySide6/Qt/lib/QtQuick.framework/Versions/A/QtQuick', 'SYMLINK'),
+  ('QtOpenGL',
+   'PySide6/Qt/lib/QtOpenGL.framework/Versions/A/QtOpenGL',
+   'SYMLINK'),
+  ('QtQml', 'PySide6/Qt/lib/QtQml.framework/Versions/A/QtQml', 'SYMLINK'),
+  ('libshiboken6.abi3.6.10.dylib',
+   'shiboken6/libshiboken6.abi3.6.10.dylib',
+   'SYMLINK'),
+  ('libpyside6.abi3.6.10.dylib',
+   'PySide6/libpyside6.abi3.6.10.dylib',
+   'SYMLINK'),
+  ('QtDBus', 'PySide6/Qt/lib/QtDBus.framework/Versions/A/QtDBus', 'SYMLINK'),
+  ('QtQmlWorkerScript',
+   'PySide6/Qt/lib/QtQmlWorkerScript.framework/Versions/A/QtQmlWorkerScript',
+   'SYMLINK'),
+  ('QtQmlMeta',
+   'PySide6/Qt/lib/QtQmlMeta.framework/Versions/A/QtQmlMeta',
+   'SYMLINK'),
+  ('QtQmlModels',
+   'PySide6/Qt/lib/QtQmlModels.framework/Versions/A/QtQmlModels',
+   'SYMLINK'),
+  ('PySide6/Qt/lib/QtCore.framework/QtCore',
+   'Versions/Current/QtCore',
+   'SYMLINK'),
+  ('PySide6/Qt/lib/QtCore.framework/Resources',
+   'Versions/Current/Resources',
+   'SYMLINK'),
+  ('PySide6/Qt/lib/QtCore.framework/Versions/A/Resources/Info.plist',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/lib/QtCore.framework/Versions/A/Resources/Info.plist',
+   'DATA'),
+  ('PySide6/Qt/lib/QtCore.framework/Versions/Current', 'A', 'SYMLINK'),
+  ('PySide6/Qt/lib/QtDBus.framework/QtDBus',
+   'Versions/Current/QtDBus',
+   'SYMLINK'),
+  ('PySide6/Qt/lib/QtDBus.framework/Resources',
+   'Versions/Current/Resources',
+   'SYMLINK'),
+  ('PySide6/Qt/lib/QtDBus.framework/Versions/A/Resources/Info.plist',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/lib/QtDBus.framework/Versions/A/Resources/Info.plist',
+   'DATA'),
+  ('PySide6/Qt/lib/QtDBus.framework/Versions/Current', 'A', 'SYMLINK'),
+  ('PySide6/Qt/lib/QtGui.framework/QtGui', 'Versions/Current/QtGui', 'SYMLINK'),
+  ('PySide6/Qt/lib/QtGui.framework/Resources',
+   'Versions/Current/Resources',
+   'SYMLINK'),
+  ('PySide6/Qt/lib/QtGui.framework/Versions/A/Resources/Info.plist',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/lib/QtGui.framework/Versions/A/Resources/Info.plist',
+   'DATA'),
+  ('PySide6/Qt/lib/QtGui.framework/Versions/Current', 'A', 'SYMLINK'),
+  ('PySide6/Qt/lib/QtNetwork.framework/QtNetwork',
+   'Versions/Current/QtNetwork',
+   'SYMLINK'),
+  ('PySide6/Qt/lib/QtNetwork.framework/Resources',
+   'Versions/Current/Resources',
+   'SYMLINK'),
+  ('PySide6/Qt/lib/QtNetwork.framework/Versions/A/Resources/Info.plist',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/lib/QtNetwork.framework/Versions/A/Resources/Info.plist',
+   'DATA'),
+  ('PySide6/Qt/lib/QtNetwork.framework/Versions/Current', 'A', 'SYMLINK'),
+  ('PySide6/Qt/lib/QtOpenGL.framework/QtOpenGL',
+   'Versions/Current/QtOpenGL',
+   'SYMLINK'),
+  ('PySide6/Qt/lib/QtOpenGL.framework/Resources',
+   'Versions/Current/Resources',
+   'SYMLINK'),
+  ('PySide6/Qt/lib/QtOpenGL.framework/Versions/A/Resources/Info.plist',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/lib/QtOpenGL.framework/Versions/A/Resources/Info.plist',
+   'DATA'),
+  ('PySide6/Qt/lib/QtOpenGL.framework/Versions/Current', 'A', 'SYMLINK'),
+  ('PySide6/Qt/lib/QtPdf.framework/QtPdf', 'Versions/Current/QtPdf', 'SYMLINK'),
+  ('PySide6/Qt/lib/QtPdf.framework/Resources',
+   'Versions/Current/Resources',
+   'SYMLINK'),
+  ('PySide6/Qt/lib/QtPdf.framework/Versions/A/Resources/Info.plist',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/lib/QtPdf.framework/Versions/A/Resources/Info.plist',
+   'DATA'),
+  ('PySide6/Qt/lib/QtPdf.framework/Versions/Current', 'A', 'SYMLINK'),
+  ('PySide6/Qt/lib/QtQml.framework/QtQml', 'Versions/Current/QtQml', 'SYMLINK'),
+  ('PySide6/Qt/lib/QtQml.framework/Resources',
+   'Versions/Current/Resources',
+   'SYMLINK'),
+  ('PySide6/Qt/lib/QtQml.framework/Versions/A/Resources/Info.plist',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/lib/QtQml.framework/Versions/A/Resources/Info.plist',
+   'DATA'),
+  ('PySide6/Qt/lib/QtQml.framework/Versions/Current', 'A', 'SYMLINK'),
+  ('PySide6/Qt/lib/QtQmlMeta.framework/QtQmlMeta',
+   'Versions/Current/QtQmlMeta',
+   'SYMLINK'),
+  ('PySide6/Qt/lib/QtQmlMeta.framework/Resources',
+   'Versions/Current/Resources',
+   'SYMLINK'),
+  ('PySide6/Qt/lib/QtQmlMeta.framework/Versions/A/Resources/Info.plist',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/lib/QtQmlMeta.framework/Versions/A/Resources/Info.plist',
+   'DATA'),
+  ('PySide6/Qt/lib/QtQmlMeta.framework/Versions/Current', 'A', 'SYMLINK'),
+  ('PySide6/Qt/lib/QtQmlModels.framework/QtQmlModels',
+   'Versions/Current/QtQmlModels',
+   'SYMLINK'),
+  ('PySide6/Qt/lib/QtQmlModels.framework/Resources',
+   'Versions/Current/Resources',
+   'SYMLINK'),
+  ('PySide6/Qt/lib/QtQmlModels.framework/Versions/A/Resources/Info.plist',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/lib/QtQmlModels.framework/Versions/A/Resources/Info.plist',
+   'DATA'),
+  ('PySide6/Qt/lib/QtQmlModels.framework/Versions/Current', 'A', 'SYMLINK'),
+  ('PySide6/Qt/lib/QtQmlWorkerScript.framework/QtQmlWorkerScript',
+   'Versions/Current/QtQmlWorkerScript',
+   'SYMLINK'),
+  ('PySide6/Qt/lib/QtQmlWorkerScript.framework/Resources',
+   'Versions/Current/Resources',
+   'SYMLINK'),
+  ('PySide6/Qt/lib/QtQmlWorkerScript.framework/Versions/A/Resources/Info.plist',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/lib/QtQmlWorkerScript.framework/Versions/A/Resources/Info.plist',
+   'DATA'),
+  ('PySide6/Qt/lib/QtQmlWorkerScript.framework/Versions/Current',
+   'A',
+   'SYMLINK'),
+  ('PySide6/Qt/lib/QtQuick.framework/QtQuick',
+   'Versions/Current/QtQuick',
+   'SYMLINK'),
+  ('PySide6/Qt/lib/QtQuick.framework/Resources',
+   'Versions/Current/Resources',
+   'SYMLINK'),
+  ('PySide6/Qt/lib/QtQuick.framework/Versions/A/Resources/Info.plist',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/lib/QtQuick.framework/Versions/A/Resources/Info.plist',
+   'DATA'),
+  ('PySide6/Qt/lib/QtQuick.framework/Versions/Current', 'A', 'SYMLINK'),
+  ('PySide6/Qt/lib/QtSvg.framework/QtSvg', 'Versions/Current/QtSvg', 'SYMLINK'),
+  ('PySide6/Qt/lib/QtSvg.framework/Resources',
+   'Versions/Current/Resources',
+   'SYMLINK'),
+  ('PySide6/Qt/lib/QtSvg.framework/Versions/A/Resources/Info.plist',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/lib/QtSvg.framework/Versions/A/Resources/Info.plist',
+   'DATA'),
+  ('PySide6/Qt/lib/QtSvg.framework/Versions/Current', 'A', 'SYMLINK'),
+  ('PySide6/Qt/lib/QtVirtualKeyboard.framework/QtVirtualKeyboard',
+   'Versions/Current/QtVirtualKeyboard',
+   'SYMLINK'),
+  ('PySide6/Qt/lib/QtVirtualKeyboard.framework/Resources',
+   'Versions/Current/Resources',
+   'SYMLINK'),
+  ('PySide6/Qt/lib/QtVirtualKeyboard.framework/Versions/A/Resources/Info.plist',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/lib/QtVirtualKeyboard.framework/Versions/A/Resources/Info.plist',
+   'DATA'),
+  ('PySide6/Qt/lib/QtVirtualKeyboard.framework/Versions/Current',
+   'A',
+   'SYMLINK'),
+  ('PySide6/Qt/lib/QtVirtualKeyboardQml.framework/QtVirtualKeyboardQml',
+   'Versions/Current/QtVirtualKeyboardQml',
+   'SYMLINK'),
+  ('PySide6/Qt/lib/QtVirtualKeyboardQml.framework/Resources',
+   'Versions/Current/Resources',
+   'SYMLINK'),
+  ('PySide6/Qt/lib/QtVirtualKeyboardQml.framework/Versions/A/Resources/Info.plist',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/lib/QtVirtualKeyboardQml.framework/Versions/A/Resources/Info.plist',
+   'DATA'),
+  ('PySide6/Qt/lib/QtVirtualKeyboardQml.framework/Versions/Current',
+   'A',
+   'SYMLINK'),
+  ('PySide6/Qt/lib/QtWidgets.framework/QtWidgets',
+   'Versions/Current/QtWidgets',
+   'SYMLINK'),
+  ('PySide6/Qt/lib/QtWidgets.framework/Resources',
+   'Versions/Current/Resources',
+   'SYMLINK'),
+  ('PySide6/Qt/lib/QtWidgets.framework/Versions/A/Resources/Info.plist',
+   '/Volumes/DataStore/Project '
+   'Dev/OPCtoModbus/opc_modbus_bundle/venv/lib/python3.14/site-packages/PySide6/Qt/lib/QtWidgets.framework/Versions/A/Resources/Info.plist',
+   'DATA'),
+  ('PySide6/Qt/lib/QtWidgets.framework/Versions/Current', 'A', 'SYMLINK'),
+  ('Python.framework/Python', 'Versions/Current/Python', 'SYMLINK'),
+  ('Python.framework/Resources', 'Versions/Current/Resources', 'SYMLINK'),
+  ('Python.framework/Versions/3.14/Resources/Info.plist',
+   '/opt/homebrew/Cellar/python@3.14/3.14.2/Frameworks/Python.framework/Versions/3.14/Resources/Info.plist',
+   'DATA'),
+  ('Python.framework/Versions/Current', '3.14', 'SYMLINK')],)
